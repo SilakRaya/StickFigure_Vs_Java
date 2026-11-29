@@ -1,0 +1,56 @@
+[gd_scene format=3 uid="uid://b1v33dufs4hp1"]
+
+[ext_resource type="AudioStream" uid="uid://c3frv1f6vgj3w" path="res://Ost/MakeMe.wav" id="1_5vv10"]
+[ext_resource type="Script" uid="uid://bb41hkf0h0ioj" path="res://Scenes/Level0/ActOne.gd" id="1_aamiu"]
+[ext_resource type="Script" uid="uid://bat7lmd0awcdu" path="res://Scenes/Level0/dark_mode_toggle.gd" id="3_71qup"]
+
+[node name="ActOne" type="Node2D" unique_id=1132066618]
+script = ExtResource("1_aamiu")
+
+[node name="AudioStreamPlayer2D" type="AudioStreamPlayer2D" parent="." unique_id=32816526]
+stream = ExtResource("1_5vv10")
+autoplay = true
+max_distance = 4096.0
+playback_type = 1
+
+[node name="Background" type="ColorRect" parent="." unique_id=961083278]
+offset_right = 720.0
+offset_bottom = 1280.0
+
+[node name="StickFigure" type="ColorRect" parent="." unique_id=1697362978]
+offset_left = 99.0
+offset_top = 130.0
+offset_right = 618.0
+offset_bottom = 558.0
+size_flags_horizontal = 4
+color = Color(0.95279294, 0.6800345, 0.8277455, 1)
+
+[node name="TextEdit" type="TextEdit" parent="." unique_id=702078992]
+offset_left = 99.0
+offset_top = 643.0
+offset_right = 618.0
+offset_bottom = 716.0
+theme_override_font_sizes/font_size = 40
+placeholder_text = ":3"
+
+[node name="CenterContainer" type="CenterContainer" parent="." unique_id=852061773]
+offset_top = 668.0
+offset_right = 720.0
+offset_bottom = 823.0
+
+[node name="Label" type="Label" parent="CenterContainer" unique_id=442398381]
+layout_mode = 2
+theme_override_colors/font_color = Color(0, 0, 0, 1)
+theme_override_font_sizes/font_size = 30
+text = "(Name your StickFigure!)"
+
+[node name="Button" type="Button" parent="." unique_id=920542953]
+offset_left = 285.0
+offset_top = 798.0
+offset_right = 442.0
+offset_bottom = 855.0
+theme_override_font_sizes/font_size = 30
+text = "Done"
+
+[node name="DarkModeToggle" type="Node" parent="." unique_id=1425836093]
+script = ExtResource("3_71qup")
