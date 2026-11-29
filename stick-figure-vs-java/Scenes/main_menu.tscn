@@ -2,16 +2,19 @@
 
 [ext_resource type="Script" uid="uid://shhq4g6t5pup" path="res://Scenes/main_menu.gd" id="1_28flt"]
 [ext_resource type="AudioStream" uid="uid://behx2e6618nc8" path="res://Ost/Main_Menu.wav" id="2_48xlc"]
+[ext_resource type="Script" uid="uid://bat7lmd0awcdu" path="res://Scenes/Level0/dark_mode_toggle.gd" id="3_1ehe0"]
 
 [node name="MainMenu" type="Control" unique_id=856524539]
 layout_mode = 3
+anchors_preset = 15
 anchor_right = 1.0
 anchor_bottom = 1.0
 offset_right = -720.0
 offset_bottom = -1280.0
 script = ExtResource("1_28flt")
 
-[node name="ColorRect" type="ColorRect" parent="." unique_id=1994235870]
+[node name="Background" type="ColorRect" parent="." unique_id=1994235870]
+unique_name_in_owner = true
 layout_mode = 0
 offset_right = 720.0
 offset_bottom = 1280.0
@@ -26,6 +29,7 @@ offset_bottom = 505.0
 layout_mode = 2
 
 [node name="Title" type="Label" parent="CenterContainer/VBoxContainer" unique_id=145214093]
+unique_name_in_owner = true
 layout_mode = 2
 theme_override_colors/font_color = Color(0, 0, 0, 1)
 theme_override_font_sizes/font_size = 50
@@ -34,6 +38,7 @@ horizontal_alignment = 1
 vertical_alignment = 1
 
 [node name="Demo" type="Label" parent="CenterContainer/VBoxContainer" unique_id=380993635]
+unique_name_in_owner = true
 layout_mode = 2
 theme_override_colors/font_color = Color(0, 0, 0, 1)
 theme_override_font_sizes/font_size = 30
@@ -75,6 +80,9 @@ text = "Exit"
 position = Vector2(366, 519)
 stream = ExtResource("2_48xlc")
 autoplay = true
+
+[node name="DarkModeToggle" type="Node" parent="." unique_id=259134472]
+script = ExtResource("3_1ehe0")
 
 [connection signal="pressed" from="CenterContainer2/VBoxContainer/NewGame" to="." method="_on_new_game_pressed"]
 [connection signal="pressed" from="CenterContainer2/VBoxContainer/Settings" to="." method="_on_settings_pressed"]

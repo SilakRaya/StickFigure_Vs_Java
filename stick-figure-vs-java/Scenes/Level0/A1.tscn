@@ -25,7 +25,8 @@ offset_bottom = 558.0
 size_flags_horizontal = 4
 color = Color(0.95279294, 0.6800345, 0.8277455, 1)
 
-[node name="TextEdit" type="TextEdit" parent="." unique_id=702078992]
+[node name="PLayerName" type="TextEdit" parent="." unique_id=702078992]
+unique_name_in_owner = true
 offset_left = 99.0
 offset_top = 643.0
 offset_right = 618.0
