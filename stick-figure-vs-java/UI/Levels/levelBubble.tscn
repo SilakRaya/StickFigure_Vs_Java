@@ -1,10 +1,39 @@
 [gd_scene format=3 uid="uid://baidclotkbtux"]
 
+[ext_resource type="Script" uid="uid://cgym5mms50nba" path="res://UI/Levels/node.gd" id="2_2q5ts"]
 [ext_resource type="Texture2D" uid="uid://claefee0koob4" path="res://UI/Levels/textures/texture_atlas_0.png" id="atlas_texture_0"]
+
+[sub_resource type="Animation" id="Animation_cjym0"]
+length = 0.001
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath("levelPlaceholder:size")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 0,
+"values": [Vector2(55, 132)]
+}
+tracks/1/type = "value"
+tracks/1/imported = false
+tracks/1/enabled = true
+tracks/1/path = NodePath("levelPlaceholder:position")
+tracks/1/interp = 1
+tracks/1/loop_wrap = true
+tracks/1/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 0,
+"values": [Vector2(205, 719)]
+}
 
 [sub_resource type="Animation" id="Animation_hf0ac"]
 resource_name = "level"
 length = 1.25
+loop_mode = 1
 tracks/0/type = "value"
 tracks/0/imported = false
 tracks/0/enabled = true
@@ -185,13 +214,48 @@ tracks/14/keys = {
 "update": 0,
 "values": [Rect2(0, 0, 192, 175), Rect2(0, 0, 192, 175)]
 }
+tracks/15/type = "value"
+tracks/15/imported = false
+tracks/15/enabled = true
+tracks/15/path = NodePath("levelPlaceholder:size")
+tracks/15/interp = 1
+tracks/15/loop_wrap = true
+tracks/15/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 0,
+"values": [Vector2(55, 132)]
+}
+tracks/16/type = "value"
+tracks/16/imported = false
+tracks/16/enabled = true
+tracks/16/path = NodePath("levelPlaceholder:position")
+tracks/16/interp = 1
+tracks/16/loop_wrap = true
+tracks/16/keys = {
+"times": PackedFloat32Array(0, 0.57, 1.2666667),
+"transitions": PackedFloat32Array(1, 1, 1),
+"update": 0,
+"values": [Vector2(205, 706), Vector2(205, 719), Vector2(205, 706)]
+}
 
 [sub_resource type="AnimationLibrary" id="AnimationLibrary_3u5oe"]
 _data = {
+&"RESET": SubResource("Animation_cjym0"),
 &"level": SubResource("Animation_hf0ac")
 }
 
 [node name="UI" type="Node2D" unique_id=1273596187]
+script = ExtResource("2_2q5ts")
+
+[node name="Button" type="Button" parent="." unique_id=1777128934]
+offset_left = 178.0
+offset_top = 717.0
+offset_right = 285.0
+offset_bottom = 832.0
+theme_override_font_sizes/font_size = 44
+text = "Click"
+flat = true
 
 [node name="level" type="Node2D" parent="." unique_id=2017866263]
 position = Vector2(220, 783)
@@ -203,6 +267,17 @@ texture = ExtResource("atlas_texture_0")
 region_enabled = true
 region_rect = Rect2(0, 0, 192, 175)
 
+[node name="levelPlaceholder" type="Label" parent="." unique_id=886051320]
+unique_name_in_owner = true
+offset_left = 205.0
+offset_top = 719.0
+offset_right = 260.0
+offset_bottom = 851.0
+theme_override_font_sizes/font_size = 96
+text = "0"
+
 [node name="AnimationPlayer" type="AnimationPlayer" parent="." unique_id=1764264232]
 libraries/ = SubResource("AnimationLibrary_3u5oe")
 autoplay = &"level"
+
+[connection signal="pressed" from="Button" to="." method="_on_button_pressed"]

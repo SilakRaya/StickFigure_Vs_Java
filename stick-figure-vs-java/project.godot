@@ -26,6 +26,7 @@ window/handheld/orientation=1
 [file_customization]
 
 folder_colors={
+"res://CutsceneTest/": "green",
 "res://Ost/": "pink",
 "res://Scenes/": "yellow",
 "res://StickFigure/": "orange",

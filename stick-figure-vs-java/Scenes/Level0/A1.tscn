@@ -59,3 +59,5 @@ position = Vector2(120, 143)
 
 [node name="DarkModeToggle" type="Node" parent="." unique_id=1425836093]
 script = ExtResource("3_71qup")
+
+[connection signal="pressed" from="Button" to="." method="_on_button_pressed"]

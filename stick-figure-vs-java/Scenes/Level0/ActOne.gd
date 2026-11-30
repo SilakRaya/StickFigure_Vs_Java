@@ -12,3 +12,7 @@ func get_Player_Name() -> String:
 func clear_Player_Name() -> void:
 	%PLayerName.clear()
 	
+
+
+func _on_button_pressed() -> void:
+	get_tree().change_scene_to_file("res://Scenes/levels.tscn")

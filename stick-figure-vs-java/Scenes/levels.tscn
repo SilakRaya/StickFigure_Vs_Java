@@ -1,3 +1,44 @@
 [gd_scene format=3 uid="uid://cyhurjx1injyq"]
 
+[ext_resource type="PackedScene" uid="uid://baidclotkbtux" path="res://UI/Levels/levelBubble.tscn" id="1_yh33m"]
+[ext_resource type="AudioStream" uid="uid://3ijo45esvaad" path="res://Ost/Void.wav" id="2_xgx5e"]
+
 [node name="Levels" type="Node2D" unique_id=488253900]
+
+[node name="ColorRect" type="ColorRect" parent="." unique_id=1902535009]
+offset_right = 720.0
+offset_bottom = 1280.0
+color = Color(0, 0, 0, 1)
+
+[node name="UI" parent="." unique_id=1273596187 instance=ExtResource("1_yh33m")]
+position = Vector2(104, 327)
+destinationScene = "uid://g0nt4unam5ej"
+
+[node name="UI2" parent="." unique_id=89553132 instance=ExtResource("1_yh33m")]
+position = Vector2(221, 120)
+level = 1
+startFrame = 1
+
+[node name="UI3" parent="." unique_id=1921855891 instance=ExtResource("1_yh33m")]
+position = Vector2(0, -67)
+level = 2
+startFrame = 2
+
+[node name="UI4" parent="." unique_id=1386698886 instance=ExtResource("1_yh33m")]
+position = Vector2(254, -233)
+level = 3
+startFrame = 3
+
+[node name="UI5" parent="." unique_id=237717253 instance=ExtResource("1_yh33m")]
+position = Vector2(-21, -430)
+level = 4
+startFrame = 4
+
+[node name="UI6" parent="." unique_id=992648610 instance=ExtResource("1_yh33m")]
+position = Vector2(223, -632)
+level = 5
+startFrame = 5
+
+[node name="AudioStreamPlayer2D" type="AudioStreamPlayer2D" parent="." unique_id=1326750803]
+stream = ExtResource("2_xgx5e")
+autoplay = true
