@@ -27,7 +27,9 @@ window/handheld/orientation=1
 
 folder_colors={
 "res://Ost/": "pink",
-"res://Scenes/": "yellow"
+"res://Scenes/": "yellow",
+"res://StickFigure/": "orange",
+"res://UI/": "red"
 }
 
 [physics]

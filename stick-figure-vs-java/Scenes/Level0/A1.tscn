@@ -3,6 +3,7 @@
 [ext_resource type="AudioStream" uid="uid://c3frv1f6vgj3w" path="res://Ost/MakeMe.wav" id="1_5vv10"]
 [ext_resource type="Script" uid="uid://bb41hkf0h0ioj" path="res://Scenes/Level0/ActOne.gd" id="1_aamiu"]
 [ext_resource type="Script" uid="uid://bat7lmd0awcdu" path="res://Scenes/Level0/dark_mode_toggle.gd" id="3_71qup"]
+[ext_resource type="PackedScene" uid="uid://tmjgba7okcfr" path="res://StickFigure/Idle/StickFigureTest2.tscn" id="3_gtuk0"]
 
 [node name="ActOne" type="Node2D" unique_id=1132066618]
 script = ExtResource("1_aamiu")
@@ -23,7 +24,7 @@ offset_top = 130.0
 offset_right = 618.0
 offset_bottom = 558.0
 size_flags_horizontal = 4
-color = Color(0.95279294, 0.6800345, 0.8277455, 1)
+color = Color(0.8954191, 0.91041106, 0.96845645, 1)
 
 [node name="PLayerName" type="TextEdit" parent="." unique_id=702078992]
 unique_name_in_owner = true
@@ -52,6 +53,9 @@ offset_right = 442.0
 offset_bottom = 855.0
 theme_override_font_sizes/font_size = 30
 text = "Done"
+
+[node name="StickFigureTest2" parent="." unique_id=587546226 instance=ExtResource("3_gtuk0")]
+position = Vector2(120, 143)
 
 [node name="DarkModeToggle" type="Node" parent="." unique_id=1425836093]
 script = ExtResource("3_71qup")
