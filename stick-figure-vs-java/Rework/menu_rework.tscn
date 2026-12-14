@@ -1,5 +1,6 @@
 [gd_scene format=3 uid="uid://drvoy7aqsm3c8"]
 
+[ext_resource type="Script" uid="uid://dpyqlrdtpkhld" path="res://Rework/menu_rework.gd" id="1_6ljn4"]
 [ext_resource type="PackedScene" uid="uid://poichh4wa64d" path="res://Rework/New folder/main_menu.tscn" id="1_fp531"]
 [ext_resource type="AudioStream" uid="uid://behx2e6618nc8" path="res://Ost/Main_Menu.wav" id="2_insar"]
 
@@ -10,6 +11,7 @@ anchor_right = 1.0
 anchor_bottom = 1.0
 grow_horizontal = 2
 grow_vertical = 2
+script = ExtResource("1_6ljn4")
 
 [node name="ColorRect" type="ColorRect" parent="." unique_id=2121032618]
 layout_mode = 0
@@ -54,3 +56,5 @@ text = "Credits"
 layout_mode = 2
 theme_override_font_sizes/font_size = 50
 text = "Exit"
+
+[connection signal="pressed" from="CenterContainer2/VBoxContainer/NewGame" to="." method="_on_new_game_pressed"]
