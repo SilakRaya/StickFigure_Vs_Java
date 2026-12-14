@@ -1,0 +1,48 @@
+[gd_scene format=3 uid="uid://csn5bboyrxnww"]
+
+[ext_resource type="Script" uid="uid://482gpjrqf1ue" path="res://Character_Creating/tracing_mechanic.gd" id="1_8t6yx"]
+[ext_resource type="Texture2D" uid="uid://bpqhgwbnksa2" path="res://Character_Creating/stickfigure_trace.png" id="2_h0byf"]
+
+[sub_resource type="Curve2D" id="Curve2D_g5tg6"]
+_data = {
+"points": PackedVector2Array(0, 0, 0, 0, 0, -234, 0, 0, 0, 0, -17, -232, 0, 0, 0, 0, -36, -218, 0, 0, 0, 0, -48, -199, 0, 0, 0, 0, -50, -176, 0, 0, 0, 0, -41, -154, 0, 0, 0, 0, -24, -138, 0, 0, 0, 0, -2, -133, 0, 0, 0, 0, 18, -135, 0, 0, 0, 0, 26, -139, 0, 0, 0, 0, 37, -147, 0, 0, 0, 0, 43, -154, 0, 0, 0, 0, 49, -166, 0, 0, 0, 0, 51, -176, 0, 0, 0, 0, 52, -189, 0, 0, 0, 0, 50, -198, 0, 0, 0, 0, 50, -198, 0, 0, 0, 0, 45, -210, 0, 0, 0, 0, 39, -218, 0, 0, 0, 0, 28, -227, 0, 0, 0, 0, 19, -231, 0, 0, 0, 0, 0, -234)
+}
+point_count = 22
+
+[sub_resource type="Curve2D" id="Curve2D_52llf"]
+
+[sub_resource type="Curve2D" id="Curve2D_v6w2t"]
+
+[sub_resource type="Curve2D" id="Curve2D_nms7s"]
+
+[sub_resource type="Curve2D" id="Curve2D_k6avy"]
+
+[sub_resource type="Curve2D" id="Curve2D_ey528"]
+
+[node name="TracingMechanic" type="Node2D" unique_id=1319651357]
+script = ExtResource("1_8t6yx")
+
+[node name="Sprite2D" type="Sprite2D" parent="." unique_id=833508088]
+scale = Vector2(0.69101125, 0.69101125)
+texture = ExtResource("2_h0byf")
+
+[node name="BodyPaths" type="Node2D" parent="." unique_id=554647759]
+unique_name_in_owner = true
+
+[node name="HeadPath" type="Path2D" parent="BodyPaths" unique_id=2060819785]
+curve = SubResource("Curve2D_g5tg6")
+
+[node name="TorsoPath" type="Path2D" parent="BodyPaths" unique_id=1036821561]
+curve = SubResource("Curve2D_52llf")
+
+[node name="LeftArmPath" type="Path2D" parent="BodyPaths" unique_id=588120259]
+curve = SubResource("Curve2D_v6w2t")
+
+[node name="RightArmPath" type="Path2D" parent="BodyPaths" unique_id=2016799058]
+curve = SubResource("Curve2D_nms7s")
+
+[node name="LeftLegPath" type="Path2D" parent="BodyPaths" unique_id=276433663]
+curve = SubResource("Curve2D_k6avy")
+
+[node name="RightLegPath" type="Path2D" parent="BodyPaths" unique_id=1882794868]
+curve = SubResource("Curve2D_ey528")

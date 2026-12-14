@@ -11,23 +11,23 @@ config_version=5
 [application]
 
 config/name="StickFigure_Vs_Java"
-run/main_scene="uid://mwmtb16g67oh"
-config/features=PackedStringArray("4.7", "Mobile")
+run/main_scene="uid://drvoy7aqsm3c8"
+config/features=PackedStringArray("4.8", "Mobile")
 config/icon="res://icon.svg"
 
 [display]
 
-window/size/viewport_width=720
-window/size/viewport_height=1280
+window/size/viewport_width=1280
+window/size/viewport_height=720
 window/stretch/mode="canvas_items"
 window/stretch/aspect="expand"
-window/handheld/orientation=1
 
 [file_customization]
 
 folder_colors={
 "res://CutsceneTest/": "green",
 "res://Ost/": "pink",
+"res://Rework/": "yellow",
 "res://Scenes/": "yellow",
 "res://StickFigure/": "orange",
 "res://UI/": "red"

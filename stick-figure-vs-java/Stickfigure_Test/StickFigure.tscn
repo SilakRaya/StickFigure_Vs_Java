@@ -1,0 +1,18 @@
+[gd_scene format=3 uid="uid://br4aweb0qs5fc"]
+
+[ext_resource type="Script" uid="uid://cg1hxpqlexem5" path="res://Stickfigure_Test/stick_figure.gd" id="1_4ipob"]
+[ext_resource type="PackedScene" uid="uid://ik6lpds6lkdj" path="res://Stickfigure_Test/player.tscn" id="1_11s1o"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_4ipob"]
+size = Vector2(113, 264)
+
+[node name="CharacterBody2D" type="CharacterBody2D" unique_id=2100247920]
+script = ExtResource("1_4ipob")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=1581422937]
+position = Vector2(-5, 2)
+shape = SubResource("RectangleShape2D_4ipob")
+debug_color = Color(0.892807, 0.30415958, 0.288374, 0.41960785)
+
+[node name="player" parent="." unique_id=641460326 instance=ExtResource("1_11s1o")]
+position = Vector2(-179, -158)
