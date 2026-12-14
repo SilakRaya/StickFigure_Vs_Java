@@ -135,4 +135,5 @@ func complete_part(path: Path2D) -> void:
 	# Check if everything is completed
 	if completed_parts.size() >= total_parts:
 		print("STICKFIGURE COMPLETED!")
+		Global.finished_tracing = true
 		all_parts_completed.emit()

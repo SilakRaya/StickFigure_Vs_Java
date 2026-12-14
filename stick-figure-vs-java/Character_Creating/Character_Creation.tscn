@@ -1,20 +1,94 @@
 [gd_scene format=3 uid="uid://tmwpaam05p6o"]
 
 [ext_resource type="PackedScene" uid="uid://csn5bboyrxnww" path="res://Character_Creating/tracing_mechanic.tscn" id="1_47mrs"]
+[ext_resource type="Script" uid="uid://beorthb5boowf" path="res://Character_Creating/character_creation.gd" id="1_mbq86"]
 [ext_resource type="AudioStream" uid="uid://c3frv1f6vgj3w" path="res://Ost/MakeMe.wav" id="2_5s8r5"]
+[ext_resource type="PackedScene" uid="uid://kyadwsawcrfd" path="res://StickFigure/intro_animation/a1.tscn" id="4_a4j7l"]
+
+[sub_resource type="Animation" id="Animation_mbq86"]
+resource_name = "C_Enter"
+length = 2.0
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath("Camera2D:zoom")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"times": PackedFloat32Array(0, 2),
+"transitions": PackedFloat32Array(1, 1),
+"update": 0,
+"values": [Vector2(0.625, 0.625), Vector2(1, 1)]
+}
+
+[sub_resource type="Animation" id="Animation_a4j7l"]
+resource_name = "C_idle"
+length = 2.0
+loop_mode = 1
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath("Camera2D:zoom")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"times": PackedFloat32Array(0, 1, 2),
+"transitions": PackedFloat32Array(1, 1, 1),
+"update": 0,
+"values": [Vector2(1, 1), Vector2(0.955, 0.955), Vector2(1, 1)]
+}
+
+[sub_resource type="Animation" id="Animation_26x8t"]
+length = 0.001
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath("Camera2D:zoom")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 0,
+"values": [Vector2(0.625, 0.625)]
+}
+
+[sub_resource type="AnimationLibrary" id="AnimationLibrary_nfavf"]
+_data = {
+&"C_Enter": SubResource("Animation_mbq86"),
+&"C_idle": SubResource("Animation_a4j7l"),
+&"RESET": SubResource("Animation_26x8t")
+}
 
 [node name="Node2D" type="Node2D" unique_id=1201923340]
+script = ExtResource("1_mbq86")
 
 [node name="ColorRect" type="ColorRect" parent="." unique_id=384227816]
-offset_right = 1280.0
-offset_bottom = 720.0
+offset_left = -1182.9999
+offset_top = -746.99994
+offset_right = 97.00012
+offset_bottom = -26.999939
+scale = Vector2(3.215, 3.215)
 mouse_filter = 2
-metadata/_edit_lock_ = true
 
 [node name="TracingMechanic" parent="." unique_id=1319651357 instance=ExtResource("1_47mrs")]
 position = Vector2(647, 343)
+line_width = 15.0
 path_tolerance = 20.0
 
 [node name="AudioStreamPlayer2D" type="AudioStreamPlayer2D" parent="." unique_id=1889192285]
 stream = ExtResource("2_5s8r5")
 autoplay = true
+
+[node name="Stickfigure" parent="." unique_id=695017725 instance=ExtResource("4_a4j7l")]
+unique_name_in_owner = true
+visible = false
+position = Vector2(219, 95)
+
+[node name="Camera2D" type="Camera2D" parent="." unique_id=864829827]
+position = Vector2(637, 355)
+zoom = Vector2(0.625, 0.625)
+
+[node name="AnimationPlayer" type="AnimationPlayer" parent="." unique_id=1111823566]
+unique_name_in_owner = true
+libraries/ = SubResource("AnimationLibrary_nfavf")
