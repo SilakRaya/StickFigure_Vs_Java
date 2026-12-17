@@ -45,46 +45,6 @@ You are a stick figure trapped inside a mysterious digital world, where **the la
 | Operators | |
 | Arrays | |
 
-```java
-public class Main {
-    public static void main(String[] args) {
-        System.out.println("Hello, World!"); // your first door opens
-    }
-}
-```
-
-## 📊 Progress Report
-
-**Last updated:** December 17, 2026
-
-![Half done](https://img.shields.io/badge/half%20done-1-yellow?style=flat-square)
-![In progress](https://img.shields.io/badge/in%20progress-2-orange?style=flat-square)
-![Planned](https://img.shields.io/badge/planned-4-lightgrey?style=flat-square)
-
-| Scene | Task | Status | Notes | Updated |
-|:---:|:---|:---:|:---|:---:|
-| **A21** | Stick figure tracing | 🟡 Half done | Tracing is sometimes inaccurate | Dec 14 |
-| **A22** | Greet animation | 🟠 In progress | Transition works, but can trigger before tracing is complete | Dec 14 |
-| **A23** | Player movement and interactions | ⚪ Planned | Basic platforming and object interaction | — |
-| **A31** | Paint bucket interaction | 🟠 In progress | Building the object scene; artist needed | Dec 16 |
-| **A32** | Paint swatch animation | ⚪ Planned | Paint floats out to form a swatch | — |
-| **A33** | Stick figure color change | ⚪ Planned | Apply the chosen color | — |
-| **A34** | Finish painting animation | ⚪ Planned | Closes the painting interaction | — |
-
-> 🎨 **Artist wanted:** we need art for the paint buckets.
-
-## 👥 Team
-
-**SilakRaya** is a small team that makes art, animation, and games.
-
-| Member | Credited on |
-|:---:|:---:|
-| **x40Arcade** | A21, A22 |
-| **LooneyLuvs** | — |
-| **Waldo** | — |
-
----
-
 <div align="center">
 
 **© 2026 SilakRaya**
