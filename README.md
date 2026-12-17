@@ -43,9 +43,11 @@ You are a stick figure trapped inside a mysterious digital world, where **the la
 | Data types | Coding interface |
 | Variables | Environment manipulation |
 | Operators | |
-| Arrays | |
+| Arrays | 
 
 <div align="center">
+  
+## If you wish to learn more or help us make this work you can view our wiki here!
 
 **© 2026 SilakRaya**
 
