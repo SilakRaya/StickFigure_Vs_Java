@@ -29,12 +29,55 @@ window/stretch/aspect="expand"
 [file_customization]
 
 folder_colors={
-"res://CutsceneTest/": "green",
+"res://ActOne/": "red",
+"res://MainMenu/": "yellow",
 "res://Ost/": "pink",
-"res://Rework/": "yellow",
-"res://Scenes/": "yellow",
-"res://StickFigure/": "orange",
-"res://UI/": "red"
+"res://StickFigure/": "orange"
+}
+
+[input]
+
+left={
+"deadzone": 0.2,
+"events": [Object(InputEventKey,
+"resource_local_to_scene": false,
+"resource_name": "",
+"device": -1,
+"window_id": 0,
+"alt_pressed": false,
+"shift_pressed": false,
+"ctrl_pressed": false,
+"meta_pressed": false,
+"pressed": false,
+"keycode": 0,
+"physical_keycode": 4194319,
+"key_label": 0,
+"unicode": 0,
+"location": 0,
+"echo": false,
+"script": null
+)]
+}
+right={
+"deadzone": 0.2,
+"events": [Object(InputEventKey,
+"resource_local_to_scene": false,
+"resource_name": "",
+"device": -1,
+"window_id": 0,
+"alt_pressed": false,
+"shift_pressed": false,
+"ctrl_pressed": false,
+"meta_pressed": false,
+"pressed": false,
+"keycode": 0,
+"physical_keycode": 4194321,
+"key_label": 0,
+"unicode": 0,
+"location": 0,
+"echo": false,
+"script": null
+)]
 }
 
 [physics]

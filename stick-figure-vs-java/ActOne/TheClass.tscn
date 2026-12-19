@@ -1,0 +1,24 @@
+[gd_scene format=3 uid="uid://ckqp1ihldgdyp"]
+
+[ext_resource type="PackedScene" uid="uid://4m2k67dnlg0v" path="res://StickFigure/stickfigure_base_test7/stickfigure.tscn" id="2_ixa4c"]
+[ext_resource type="Texture2D" uid="uid://beeg1wkgpiuv0" path="res://icon.svg" id="2_k4h8a"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_ixa4c"]
+size = Vector2(3961.5, 123.5)
+
+[node name="TheClass" type="Node2D" unique_id=1822180838]
+
+[node name="StaticBody2D" type="StaticBody2D" parent="." unique_id=1515404053]
+
+[node name="Icon" type="Sprite2D" parent="StaticBody2D" unique_id=1709608826]
+position = Vector2(862, 621.00006)
+scale = Vector2(30.960938, 1)
+texture = ExtResource("2_k4h8a")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="StaticBody2D" unique_id=1379020787]
+position = Vector2(862.25, 622.25)
+shape = SubResource("RectangleShape2D_ixa4c")
+debug_color = Color(0.69661945, 0.45566624, 0.018185146, 0.41960785)
+
+[node name="stickfigure_base" parent="." unique_id=1620358556 instance=ExtResource("2_ixa4c")]
+position = Vector2(133, -373)
