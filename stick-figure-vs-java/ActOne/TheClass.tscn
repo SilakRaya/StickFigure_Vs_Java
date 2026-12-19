@@ -1,24 +1,114 @@
 [gd_scene format=3 uid="uid://ckqp1ihldgdyp"]
 
-[ext_resource type="PackedScene" uid="uid://4m2k67dnlg0v" path="res://StickFigure/stickfigure_base_test7/stickfigure.tscn" id="2_ixa4c"]
+[ext_resource type="PackedScene" uid="uid://h1awaavsf8n1" path="res://StickFigure/stickfigure_base_test7/stickfigure.tscn" id="2_ixa4c"]
 [ext_resource type="Texture2D" uid="uid://beeg1wkgpiuv0" path="res://icon.svg" id="2_k4h8a"]
+[ext_resource type="Script" uid="uid://cga2xdo681v80" path="res://ActOne/HurtBox.cs" id="3_k4h8a"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_b7xaf"]
+size = Vector2(448, 137)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_ne8rg"]
+size = Vector2(400, 161)
 
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_ixa4c"]
-size = Vector2(3961.5, 123.5)
+size = Vector2(2381.5, 123.5)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_77vl8"]
+size = Vector2(66, 1018)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_vwijp"]
+size = Vector2(656, 128)
 
 [node name="TheClass" type="Node2D" unique_id=1822180838]
+
+[node name="StaticBody2D3" type="StaticBody2D" parent="." unique_id=551572311]
+modulate = Color(1, 0.3019608, 0.3647059, 1)
+
+[node name="Icon" type="Sprite2D" parent="StaticBody2D3" unique_id=1364734207]
+position = Vector2(1464, 672)
+scale = Vector2(3.4999993, 1)
+texture = ExtResource("2_k4h8a")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="StaticBody2D3" unique_id=582386471]
+position = Vector2(1464, 675.5)
+shape = SubResource("RectangleShape2D_b7xaf")
+debug_color = Color(0.9382292, 1.5690624e-05, 0.62672657, 0.41960785)
+
+[node name="Spikes" type="Area2D" parent="StaticBody2D3" unique_id=161573760]
+unique_name_in_owner = true
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="StaticBody2D3/Spikes" unique_id=85766138]
+position = Vector2(1464, 663.5)
+shape = SubResource("RectangleShape2D_ne8rg")
+debug_color = Color(0.8595472, 0.3304529, 0.40302303, 0.41960785)
 
 [node name="StaticBody2D" type="StaticBody2D" parent="." unique_id=1515404053]
 
 [node name="Icon" type="Sprite2D" parent="StaticBody2D" unique_id=1709608826]
-position = Vector2(862, 621.00006)
-scale = Vector2(30.960938, 1)
+position = Vector2(67.75, 621.00006)
+scale = Vector2(18.550781, 1)
 texture = ExtResource("2_k4h8a")
 
 [node name="CollisionShape2D" type="CollisionShape2D" parent="StaticBody2D" unique_id=1379020787]
-position = Vector2(862.25, 622.25)
+position = Vector2(72.25, 622.25)
 shape = SubResource("RectangleShape2D_ixa4c")
 debug_color = Color(0.69661945, 0.45566624, 0.018185146, 0.41960785)
 
-[node name="stickfigure_base" parent="." unique_id=1620358556 instance=ExtResource("2_ixa4c")]
-position = Vector2(133, -373)
+[node name="CollisionShape2D2" type="CollisionShape2D" parent="StaticBody2D" unique_id=525912361]
+position = Vector2(-1083, 62)
+shape = SubResource("RectangleShape2D_77vl8")
+debug_color = Color(0.76408046, 0.44808072, 0.103072114, 0.41960785)
+
+[node name="Player" parent="." unique_id=743474034 instance=ExtResource("2_ixa4c")]
+unique_name_in_owner = true
+position = Vector2(31, -251)
+
+[node name="Label" type="Label" parent="." unique_id=1619815806]
+offset_left = -680.0
+offset_top = 312.0
+offset_right = -168.0
+offset_bottom = 404.0
+theme_override_font_sizes/font_size = 57
+text = "(WASD) - To move"
+
+[node name="Label" type="Label" parent="Label" unique_id=1767548879]
+layout_mode = 0
+offset_left = 1848.0
+offset_top = -24.0
+offset_right = 2413.0
+offset_bottom = 68.0
+theme_override_font_sizes/font_size = 57
+text = "(SpaceBar) - To Jump"
+
+[node name="Label2" type="Label" parent="." unique_id=91888195]
+offset_left = -944.0
+offset_top = -230.0
+offset_right = -84.0
+offset_bottom = -138.0
+theme_override_font_sizes/font_size = 52
+text = "After tracing the player falls here"
+
+[node name="Label3" type="Label" parent="." unique_id=1625194680]
+offset_left = -88.0
+offset_top = -496.0
+offset_right = 138.0
+offset_bottom = -404.0
+theme_override_font_sizes/font_size = 52
+text = "(31, -251)"
+
+[node name="StaticBody2D2" type="StaticBody2D" parent="." unique_id=1170934601]
+position = Vector2(104, 16)
+metadata/_edit_group_ = true
+
+[node name="Icon" type="Sprite2D" parent="StaticBody2D2" unique_id=1333453790]
+position = Vector2(1888.0001, 622)
+scale = Vector2(5.125, 1)
+texture = ExtResource("2_k4h8a")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="StaticBody2D2" unique_id=616373356]
+position = Vector2(1888, 624)
+shape = SubResource("RectangleShape2D_vwijp")
+debug_color = Color(0.6626833, 0.5061525, 0.1973035, 0.41960785)
+
+[node name="HurtBox" type="Node" parent="." unique_id=866969879]
+script = ExtResource("3_k4h8a")

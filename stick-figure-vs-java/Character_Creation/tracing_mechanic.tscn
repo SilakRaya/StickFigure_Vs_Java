@@ -1,6 +1,6 @@
 [gd_scene format=3 uid="uid://csn5bboyrxnww"]
 
-[ext_resource type="Script" uid="uid://482gpjrqf1ue" path="res://Character_Creation/tracing_mechanic.gd" id="1_8t6yx"]
+[ext_resource type="Script" uid="uid://dgi2p2slc8kmg" path="res://Character_Creation/TracingMechanic.cs" id="1_i1igx"]
 [ext_resource type="Texture2D" uid="uid://bpqhgwbnksa2" path="res://Character_Creation/stickfigure_trace.png" id="2_h0byf"]
 
 [sub_resource type="Curve2D" id="Curve2D_g5tg6"]
@@ -40,8 +40,8 @@ _data = {
 point_count = 11
 
 [node name="TracingMechanic" type="Node2D" unique_id=1319651357]
-script = ExtResource("1_8t6yx")
-line_width = 10.0
+script = ExtResource("1_i1igx")
+LineWidth = 20.0
 
 [node name="Sprite2D" type="Sprite2D" parent="." unique_id=833508088]
 scale = Vector2(0.69101125, 0.69101125)
