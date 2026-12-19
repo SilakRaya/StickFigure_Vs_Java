@@ -46,18 +46,21 @@ public partial class MainMenu : Control
 	private void SettingsPressed()
     {
         GD.Print("Settings Button Pressed!");
+		GetTree().ChangeSceneToFile("res://MainMenu/settings.tscn");
     }
 
     // Credits
     private void CreditsPressed()
     {
         GD.Print("Credits Button Pressed!");
+		GetTree().ChangeSceneToFile("res://MainMenu/credits.tscn");
     }
 
 	// Exit
 	private void ExitPressed()
 	{
 		GD.Print("Exit Button Pressed!");
+		GetTree().Quit();
 	}
 
 	// This is just for study

@@ -1,0 +1,50 @@
+[gd_scene format=3 uid="uid://btkcsvp5ut2qy"]
+
+[ext_resource type="Script" uid="uid://dfsfw23vg88o1" path="res://MainMenu/credits.gd" id="1_kvwo3"]
+[ext_resource type="AudioStream" uid="uid://bfomhpyn7lxjc" path="res://Ost/TurnedMeUp.wav" id="2_ct2ey"]
+
+[node name="Credits" type="Control" unique_id=878057785]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+script = ExtResource("1_kvwo3")
+
+[node name="ColorRect" type="ColorRect" parent="." unique_id=1218653917]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+
+[node name="CenterContainer" type="CenterContainer" parent="." unique_id=2109505]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_bottom = -120.0
+grow_horizontal = 2
+grow_vertical = 2
+
+[node name="Label" type="Label" parent="CenterContainer" unique_id=1544837352]
+layout_mode = 2
+theme_override_colors/font_color = Color(0, 0, 0, 1)
+theme_override_font_sizes/font_size = 139
+text = "Credits WIP"
+
+[node name="TryAgainBtn" type="Button" parent="." unique_id=1572687555]
+unique_name_in_owner = true
+layout_mode = 0
+offset_left = 461.0
+offset_top = 411.0
+offset_right = 821.0
+offset_bottom = 515.0
+theme_override_font_sizes/font_size = 70
+text = "Go Back"
+
+[node name="AudioStreamPlayer2D" type="AudioStreamPlayer2D" parent="." unique_id=526525906]
+stream = ExtResource("2_ct2ey")
+autoplay = true
+
+[connection signal="pressed" from="TryAgainBtn" to="." method="_on_try_again_btn_pressed"]

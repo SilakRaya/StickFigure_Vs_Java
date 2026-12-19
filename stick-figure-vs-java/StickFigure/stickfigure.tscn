@@ -1,6 +1,6 @@
 [gd_scene format=3 uid="uid://h1awaavsf8n1"]
 
-[ext_resource type="Script" uid="uid://dfmywyfmfy36d" path="res://StickFigure/stickfigure_base_test7/Stickfigure.cs" id="1_tjcls"]
+[ext_resource type="Script" uid="uid://dfmywyfmfy36d" path="res://StickFigure/Stickfigure.cs" id="1_tjcls"]
 [ext_resource type="Texture2D" uid="uid://beeg1wkgpiuv0" path="res://icon.svg" id="3_qppxw"]
 
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_k1mol"]

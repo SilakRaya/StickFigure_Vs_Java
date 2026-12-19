@@ -8,6 +8,12 @@ public partial class Stickfigure : CharacterBody2D
     public string StickfigureName { get; set; }
 
     [Export]
+    public float Health { get; set; } = 100.0f;
+
+    [Export]
+    public float Stamina { get; set; }
+
+    [Export]
     public Color StickfigureColor { get; set; }
 
     //private Node2D _visuals;
@@ -18,14 +24,18 @@ public partial class Stickfigure : CharacterBody2D
 
     public const float JumpVelocity = -600.0f;
 
+    // This method runs when it enters the scene
     public override void _Ready()
     {
         //_visuals = GetNode<Node2D>("%Visuals");
         //_anim = GetNode<AnimationPlayer>("%AnimationPlayer");
+
         if (StickfigureName == null)
         {
             StickfigureName = "Bob";
         }
+
+        DisplayStatus();
     }
 
     public override void _PhysicsProcess(double delta)
@@ -69,5 +79,38 @@ public partial class Stickfigure : CharacterBody2D
 
         Velocity = velocity;
         MoveAndSlide();
+    }
+
+    /// <summary>
+    /// This method is used to heal the player
+    /// </summary>
+    /// <param name="amount">The amount of health to restore</param>
+    public void Heal(float amount)
+    {
+        Health += amount;
+    }
+
+    /// <summary>
+    /// This method is used to take damage
+    /// </summary>
+    /// <param name="amount">The amount of damage player takes</param>
+    public void Damage(float amount)
+    {
+        Health -= amount;
+        GD.Print($"{StickfigureName} took {amount} damaged! Current health: {Health}");
+
+        if (Health == 0)
+        {
+            GD.Print($"Player {StickfigureName} dies!");
+            GetTree().ChangeSceneToFile("res://StickFigure/game_over.tscn");
+        }
+    }
+
+    public void DisplayStatus()
+    {
+        GD.Print($"Name : {StickfigureName}");
+        GD.Print($"Color : {StickfigureColor}");
+        GD.Print($"Health : {Health}");
+        GD.Print($"Stamina : {Stamina}");
     }
 }

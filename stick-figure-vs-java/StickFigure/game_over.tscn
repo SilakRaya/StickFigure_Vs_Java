@@ -1,0 +1,45 @@
+[gd_scene format=3 uid="uid://bobkxsxep2dga"]
+
+[ext_resource type="Script" uid="uid://c64yy5sqkewk5" path="res://StickFigure/game_over.gd" id="1_qnri1"]
+
+[node name="GameOver" type="Control" unique_id=1936592708]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+script = ExtResource("1_qnri1")
+
+[node name="ColorRect" type="ColorRect" parent="." unique_id=1790457366]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+
+[node name="CenterContainer" type="CenterContainer" parent="." unique_id=482063161]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_bottom = -120.0
+grow_horizontal = 2
+grow_vertical = 2
+
+[node name="Label" type="Label" parent="CenterContainer" unique_id=2076219234]
+layout_mode = 2
+theme_override_colors/font_color = Color(0, 0, 0, 1)
+theme_override_font_sizes/font_size = 139
+text = "YOU DIED!"
+
+[node name="TryAgainBtn" type="Button" parent="." unique_id=1156477347]
+unique_name_in_owner = true
+layout_mode = 0
+offset_left = 461.0
+offset_top = 411.0
+offset_right = 821.0
+offset_bottom = 515.0
+theme_override_font_sizes/font_size = 70
+text = "Try Again"
+
+[connection signal="pressed" from="TryAgainBtn" to="." method="_on_try_again_btn_pressed"]
