@@ -14,7 +14,6 @@ public partial class MainMenu : Control
 		PrintText(text);
         ButtonManager();
     }
-	
 
 	// Called every frame. 'delta' is the elapsed time since the previous frame.
 	public override void _Process(double delta)
@@ -54,7 +53,7 @@ public partial class MainMenu : Control
     {
         GD.Print("Credits Button Pressed!");
     }
-    
+
 	// Exit
 	private void ExitPressed()
 	{
@@ -67,7 +66,7 @@ public partial class MainMenu : Control
 		if (text == null || text.Length == 0)
 		{
 			GD.Print("Text is null or empty");
-        } 
+        }
 		else
 		{
             GD.Print(text);

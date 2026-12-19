@@ -12,7 +12,6 @@ public partial class Stickfigure : CharacterBody2D
 
     //private Node2D _visuals;
     //private AnimationPlayer _anim;
-
     public const float WalkingSpeed = 600.0f;
 
     public const float RunningSpeed = 900.0f;

@@ -1,0 +1,60 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\kenne\\OneDrive\\Desktop\\StickFigure_Vs_Java\\stick-figure-vs-java\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{CE754FE1-4243-49A4-ACC0-A99F324EF591}|StickFigure_Vs_Java.csproj|c:\\users\\kenne\\onedrive\\desktop\\stickfigure_vs_java\\stick-figure-vs-java\\mainmenu\\mainmenu.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CE754FE1-4243-49A4-ACC0-A99F324EF591}|StickFigure_Vs_Java.csproj|solutionrelative:mainmenu\\mainmenu.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CE754FE1-4243-49A4-ACC0-A99F324EF591}|StickFigure_Vs_Java.csproj|c:\\users\\kenne\\onedrive\\desktop\\stickfigure_vs_java\\stick-figure-vs-java\\stickfigure\\stickfigure_base_test7\\stickfigure.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CE754FE1-4243-49A4-ACC0-A99F324EF591}|StickFigure_Vs_Java.csproj|solutionrelative:stickfigure\\stickfigure_base_test7\\stickfigure.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 2,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{aa2115a1-9712-457b-9047-dbb71ca2cdd2}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Stickfigure.cs",
+              "DocumentMoniker": "C:\\Users\\kenne\\OneDrive\\Desktop\\StickFigure_Vs_Java\\stick-figure-vs-java\\StickFigure\\stickfigure_base_test7\\Stickfigure.cs",
+              "RelativeDocumentMoniker": "StickFigure\\stickfigure_base_test7\\Stickfigure.cs",
+              "ToolTip": "C:\\Users\\kenne\\OneDrive\\Desktop\\StickFigure_Vs_Java\\stick-figure-vs-java\\StickFigure\\stickfigure_base_test7\\Stickfigure.cs",
+              "RelativeToolTip": "StickFigure\\stickfigure_base_test7\\Stickfigure.cs",
+              "ViewState": "AgIAAAwAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-19T10:53:19.94Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "MainMenu.cs",
+              "DocumentMoniker": "C:\\Users\\kenne\\OneDrive\\Desktop\\StickFigure_Vs_Java\\stick-figure-vs-java\\MainMenu\\MainMenu.cs",
+              "RelativeDocumentMoniker": "MainMenu\\MainMenu.cs",
+              "ToolTip": "C:\\Users\\kenne\\OneDrive\\Desktop\\StickFigure_Vs_Java\\stick-figure-vs-java\\MainMenu\\MainMenu.cs",
+              "RelativeToolTip": "MainMenu\\MainMenu.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAACAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-19T10:40:00.545Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
