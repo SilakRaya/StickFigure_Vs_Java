@@ -4,6 +4,7 @@
 [ext_resource type="Texture2D" uid="uid://beeg1wkgpiuv0" path="res://icon.svg" id="2_k4h8a"]
 [ext_resource type="Script" uid="uid://cga2xdo681v80" path="res://ActOne/HurtBox.cs" id="3_k4h8a"]
 [ext_resource type="AudioStream" uid="uid://dua2vusraeyk0" path="res://Ost/TheClass.wav" id="4_b7xaf"]
+[ext_resource type="PackedScene" uid="uid://bht65vc3dwxin" path="res://ActOne/HealingItems/Medkit.tscn" id="5_ne8rg"]
 
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_ne8rg"]
 size = Vector2(400, 161)
@@ -39,10 +40,10 @@ text = "(SpaceBar) - To Jump"
 
 [node name="Label" type="Label" parent="DevNotes" unique_id=1619815806]
 layout_mode = 0
-offset_left = -680.0
-offset_top = 312.0
-offset_right = -168.0
-offset_bottom = 404.0
+offset_left = 168.0
+offset_top = 216.0
+offset_right = 680.0
+offset_bottom = 308.0
 theme_override_font_sizes/font_size = 57
 text = "(WASD) - To move"
 
@@ -184,3 +185,7 @@ debug_color = Color(0.7747468, 0.4381285, 0.15401852, 0.41960785)
 
 [node name="HurtBox" type="Node" parent="." unique_id=866969879]
 script = ExtResource("3_k4h8a")
+
+[node name="Medkit" parent="." unique_id=1292315728 instance=ExtResource("5_ne8rg")]
+unique_name_in_owner = true
+position = Vector2(-656, 400)
