@@ -30,6 +30,10 @@ window/stretch/aspect="expand"
 
 project/assembly_name="StickFigure_Vs_Java"
 
+[editor_plugins]
+
+enabled=PackedStringArray("res://addons/csharp_editor_mod/plugin.cfg")
+
 [file_customization]
 
 folder_colors={
