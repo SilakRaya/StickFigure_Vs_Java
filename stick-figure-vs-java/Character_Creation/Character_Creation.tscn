@@ -3,6 +3,7 @@
 [ext_resource type="PackedScene" uid="uid://csn5bboyrxnww" path="res://Character_Creation/tracing_mechanic.tscn" id="1_47mrs"]
 [ext_resource type="Script" uid="uid://beorthb5boowf" path="res://Character_Creation/character_creation.gd" id="1_mbq86"]
 [ext_resource type="AudioStream" uid="uid://c3frv1f6vgj3w" path="res://Ost/MakeMe.wav" id="2_5s8r5"]
+[ext_resource type="PackedScene" uid="uid://7w0xopyvbc2s" path="res://ActOne/Assets/Crane/Crane.tscn" id="2_xftxa"]
 
 [sub_resource type="Animation" id="Animation_mbq86"]
 resource_name = "C_Enter"
@@ -70,10 +71,12 @@ offset_bottom = -26.999939
 scale = Vector2(3.215, 3.215)
 mouse_filter = 2
 
+[node name="Crane" parent="." unique_id=889632698 instance=ExtResource("2_xftxa")]
+position = Vector2(-337, -608)
+scale = Vector2(3, 3)
+
 [node name="TracingMechanic" parent="." unique_id=1319651357 instance=ExtResource("1_47mrs")]
 position = Vector2(647, 343)
-line_width = 15.0
-path_tolerance = 20.0
 
 [node name="AudioStreamPlayer2D" type="AudioStreamPlayer2D" parent="." unique_id=1889192285]
 stream = ExtResource("2_5s8r5")

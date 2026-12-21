@@ -4,7 +4,9 @@
 [ext_resource type="Texture2D" uid="uid://beeg1wkgpiuv0" path="res://icon.svg" id="2_k4h8a"]
 [ext_resource type="Script" uid="uid://cga2xdo681v80" path="res://ActOne/HurtBox.cs" id="3_k4h8a"]
 [ext_resource type="AudioStream" uid="uid://dua2vusraeyk0" path="res://Ost/TheClass.wav" id="4_b7xaf"]
+[ext_resource type="Texture2D" uid="uid://b0wpivm1qeu5i" path="res://ActOne/Assets/TheClassBG.png" id="4_vwijp"]
 [ext_resource type="PackedScene" uid="uid://bht65vc3dwxin" path="res://ActOne/HealingItems/Medkit.tscn" id="5_ne8rg"]
+[ext_resource type="PackedScene" uid="uid://7w0xopyvbc2s" path="res://ActOne/Assets/Crane/Crane.tscn" id="7_vxxub"]
 
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_ne8rg"]
 size = Vector2(400, 161)
@@ -23,6 +25,13 @@ size = Vector2(1665, 128)
 
 [node name="TheClass" type="Node2D" unique_id=1822180838]
 
+[node name="ColorRect" type="ColorRect" parent="." unique_id=1815897359]
+offset_left = -2608.0
+offset_top = -1448.0
+offset_right = 4784.0
+offset_bottom = 1464.0
+metadata/_edit_lock_ = true
+
 [node name="DevNotes" type="Control" parent="." unique_id=2023447617]
 layout_mode = 3
 anchors_preset = 0
@@ -35,6 +44,7 @@ offset_left = 1168.0
 offset_top = 288.0
 offset_right = 1733.0
 offset_bottom = 380.0
+theme_override_colors/font_color = Color(0, 0, 0, 1)
 theme_override_font_sizes/font_size = 57
 text = "(SpaceBar) - To Jump"
 
@@ -44,6 +54,7 @@ offset_left = 168.0
 offset_top = 216.0
 offset_right = 680.0
 offset_bottom = 308.0
+theme_override_colors/font_color = Color(0, 0, 0, 1)
 theme_override_font_sizes/font_size = 57
 text = "(WASD) - To move"
 
@@ -53,6 +64,7 @@ offset_left = 208.0
 offset_top = 312.0
 offset_right = 720.0
 offset_bottom = 404.0
+theme_override_colors/font_color = Color(0, 0, 0, 1)
 theme_override_font_sizes/font_size = 57
 text = "(Shift) - To sprint"
 
@@ -62,6 +74,7 @@ offset_left = -944.0
 offset_top = -230.0
 offset_right = -84.0
 offset_bottom = -138.0
+theme_override_colors/font_color = Color(0, 0, 0, 1)
 theme_override_font_sizes/font_size = 52
 text = "After tracing the player falls here"
 
@@ -71,6 +84,7 @@ offset_left = -88.0
 offset_top = -496.0
 offset_right = 138.0
 offset_bottom = -404.0
+theme_override_colors/font_color = Color(0, 0, 0, 1)
 theme_override_font_sizes/font_size = 52
 text = "(31, -251)"
 
@@ -112,6 +126,11 @@ position = Vector2(3577.0002, 702)
 scale = Vector2(3.109375, 1)
 texture = ExtResource("2_k4h8a")
 
+[node name="Crane2" parent="." unique_id=889632698 instance=ExtResource("7_vxxub")]
+position = Vector2(-627, -884)
+scale = Vector2(2, 2)
+SelectedAnimation = "hatch_open"
+
 [node name="Player" parent="." unique_id=743474034 instance=ExtResource("2_ixa4c")]
 unique_name_in_owner = true
 position = Vector2(31, -251)
@@ -127,10 +146,12 @@ max_distance = 4096.0
 [node name="StaticBody2D" type="StaticBody2D" parent="Platforms" unique_id=1515404053]
 metadata/_edit_group_ = true
 
-[node name="Icon" type="Sprite2D" parent="Platforms/StaticBody2D" unique_id=1709608826]
-position = Vector2(67.75, 621.00006)
-scale = Vector2(18.550781, 1)
-texture = ExtResource("2_k4h8a")
+[node name="Ground" type="Sprite2D" parent="Platforms/StaticBody2D" unique_id=2036718434]
+position = Vector2(40.000004, 1132.375)
+scale = Vector2(2.2602422, 3.6204224)
+texture = ExtResource("4_vwijp")
+region_enabled = true
+region_rect = Rect2(0, 0, 1074, 355)
 
 [node name="CollisionShape2D" type="CollisionShape2D" parent="Platforms/StaticBody2D" unique_id=1379020787]
 position = Vector2(72.25, 622.25)
@@ -189,3 +210,12 @@ script = ExtResource("3_k4h8a")
 [node name="Medkit" parent="." unique_id=1292315728 instance=ExtResource("5_ne8rg")]
 unique_name_in_owner = true
 position = Vector2(-656, 400)
+
+[node name="Bg1" type="Node2D" parent="." unique_id=703731961]
+
+[node name="Sprite2D" type="Sprite2D" parent="Bg1" unique_id=281129020]
+position = Vector2(-34.000004, -1287.0001)
+scale = Vector2(3.9869134, 4.2126174)
+texture = ExtResource("4_vwijp")
+region_enabled = true
+region_rect = Rect2(0, 374, 1108, 214)

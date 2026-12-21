@@ -19,5 +19,6 @@ offset_left = 32.0
 offset_top = 24.0
 offset_right = 163.0
 offset_bottom = 73.0
+theme_override_colors/font_color = Color(0, 0, 0, 1)
 theme_override_font_sizes/font_size = 35
 text = "Health: "
