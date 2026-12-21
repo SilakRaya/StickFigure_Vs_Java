@@ -11,8 +11,8 @@ size = Vector2(64, 265.25)
 script = ExtResource("1_tjcls")
 
 [node name="Camera2D" type="Camera2D" parent="." unique_id=2052936547]
-offset = Vector2(0, -400)
-zoom = Vector2(0.3, 0.3)
+offset = Vector2(0, -200)
+zoom = Vector2(0.36, 0.36)
 
 [node name="Icon" type="Sprite2D" parent="." unique_id=1907051878]
 scale = Vector2(0.49218753, 2.0703125)

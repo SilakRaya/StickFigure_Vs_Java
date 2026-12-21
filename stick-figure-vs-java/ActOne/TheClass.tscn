@@ -1,15 +1,124 @@
 [gd_scene format=3 uid="uid://ckqp1ihldgdyp"]
 
+[ext_resource type="Script" uid="uid://bki611ie3tyfo" path="res://ActOne/the_class.gd" id="1_e2sto"]
+[ext_resource type="Script" uid="uid://c240hswjr0hud" path="res://ActOne/crane_cutscene.gd" id="2_77vl8"]
 [ext_resource type="PackedScene" uid="uid://h1awaavsf8n1" path="res://StickFigure/stickfigure.tscn" id="2_ixa4c"]
 [ext_resource type="Texture2D" uid="uid://beeg1wkgpiuv0" path="res://icon.svg" id="2_k4h8a"]
+[ext_resource type="PackedScene" uid="uid://ixm4ahra8hu2" path="res://ActOne/Assets/Crane_2/Crane_2.tscn" id="2_ne8rg"]
 [ext_resource type="Script" uid="uid://cga2xdo681v80" path="res://ActOne/HurtBox.cs" id="3_k4h8a"]
 [ext_resource type="AudioStream" uid="uid://dua2vusraeyk0" path="res://Ost/TheClass.wav" id="4_b7xaf"]
 [ext_resource type="Texture2D" uid="uid://b0wpivm1qeu5i" path="res://ActOne/Assets/TheClassBG.png" id="4_vwijp"]
 [ext_resource type="PackedScene" uid="uid://bht65vc3dwxin" path="res://ActOne/HealingItems/Medkit.tscn" id="5_ne8rg"]
-[ext_resource type="PackedScene" uid="uid://7w0xopyvbc2s" path="res://ActOne/Assets/Crane/Crane.tscn" id="7_vxxub"]
+[ext_resource type="PackedScene" uid="uid://dxgooie6m1h7g" path="res://StickFigure/player_ui.tscn" id="8_vxxub"]
 
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_ne8rg"]
 size = Vector2(400, 161)
+
+[sub_resource type="Animation" id="Animation_ne8rg"]
+resource_name = "CraneAnimation"
+length = 2.0
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath("Crane_2:position")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"times": PackedFloat32Array(0, 2, 2.2666667, 2.5),
+"transitions": PackedFloat32Array(1, 1, 1, 1),
+"update": 0,
+"values": [Vector2(-1182, 0), Vector2(-14.5, 0), Vector2(0, 0), Vector2(-14.5, 0)]
+}
+tracks/1/type = "value"
+tracks/1/imported = false
+tracks/1/enabled = true
+tracks/1/path = NodePath("%CraneCamera:zoom")
+tracks/1/interp = 1
+tracks/1/loop_wrap = true
+tracks/1/keys = {
+"times": PackedFloat32Array(0, 0.7212, 2),
+"transitions": PackedFloat32Array(1, 1, 1),
+"update": 0,
+"values": [Vector2(0.3, 0.3), Vector2(0.285, 0.285), Vector2(0.445, 0.445)]
+}
+
+[sub_resource type="Animation" id="Animation_vwijp"]
+resource_name = "Crane_Halt"
+length = 1.36
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath("Crane_2:position")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"times": PackedFloat32Array(0, 0.26, 0.62999994),
+"transitions": PackedFloat32Array(1, 1, 1),
+"update": 0,
+"values": [Vector2(-14.5, 0), Vector2(0, 0), Vector2(-14.5, 0)]
+}
+
+[sub_resource type="Animation" id="Animation_vxxub"]
+resource_name = "Crane_Idle"
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath("Crane_2:SelectedAnimation")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 1,
+"values": ["idle"]
+}
+
+[sub_resource type="Animation" id="Animation_77vl8"]
+length = 0.001
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath("Crane_2:position")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 0,
+"values": [Vector2(-1182, 0)]
+}
+tracks/1/type = "value"
+tracks/1/imported = false
+tracks/1/enabled = true
+tracks/1/path = NodePath("Crane_2:SelectedAnimation")
+tracks/1/interp = 1
+tracks/1/loop_wrap = true
+tracks/1/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 1,
+"values": ["hatch_move"]
+}
+tracks/2/type = "value"
+tracks/2/imported = false
+tracks/2/enabled = true
+tracks/2/path = NodePath("%CraneCamera:zoom")
+tracks/2/interp = 1
+tracks/2/loop_wrap = true
+tracks/2/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 0,
+"values": [Vector2(0.3, 0.3)]
+}
+
+[sub_resource type="AnimationLibrary" id="AnimationLibrary_vwijp"]
+_data = {
+&"Crane_Enter": SubResource("Animation_ne8rg"),
+&"Crane_Halt": SubResource("Animation_vwijp"),
+&"Crane_Idle": SubResource("Animation_vxxub"),
+&"RESET": SubResource("Animation_77vl8")
+}
 
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_ixa4c"]
 size = Vector2(2381.5, 123.5)
@@ -23,7 +132,11 @@ size = Vector2(656, 128)
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_k4h8a"]
 size = Vector2(1665, 128)
 
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_e2sto"]
+size = Vector2(543, 151)
+
 [node name="TheClass" type="Node2D" unique_id=1822180838]
+script = ExtResource("1_e2sto")
 
 [node name="ColorRect" type="ColorRect" parent="." unique_id=1815897359]
 offset_left = -2608.0
@@ -126,20 +239,34 @@ position = Vector2(3577.0002, 702)
 scale = Vector2(3.109375, 1)
 texture = ExtResource("2_k4h8a")
 
-[node name="Crane2" parent="." unique_id=889632698 instance=ExtResource("7_vxxub")]
+[node name="Crane_Cutscene" type="Node2D" parent="." unique_id=811516079]
 position = Vector2(-627, -884)
 scale = Vector2(2, 2)
-SelectedAnimation = "hatch_open"
+script = ExtResource("2_77vl8")
+
+[node name="Crane_2" parent="Crane_Cutscene" unique_id=1525529676 instance=ExtResource("2_ne8rg")]
+position = Vector2(-1182, 0)
+SelectedAnimation = "hatch_move"
+
+[node name="CraneCamera" type="Camera2D" parent="Crane_Cutscene" unique_id=492029287]
+unique_name_in_owner = true
+position = Vector2(327, 373)
+zoom = Vector2(0.3, 0.3)
+
+[node name="CraneAnimation" type="AnimationPlayer" parent="Crane_Cutscene" unique_id=200653605]
+unique_name_in_owner = true
+libraries/ = SubResource("AnimationLibrary_vwijp")
 
 [node name="Player" parent="." unique_id=743474034 instance=ExtResource("2_ixa4c")]
 unique_name_in_owner = true
-position = Vector2(31, -251)
+position = Vector2(-2, -253)
+scale = Vector2(1.2, 1.2)
 
-[node name="AudioStreamPlayer2D" type="AudioStreamPlayer2D" parent="Player" unique_id=948834708]
-position = Vector2(-31, 251)
+[node name="AudioStreamPlayer2D" type="AudioStreamPlayer2D" parent="Player" unique_id=1545556866]
+position = Vector2(24.166666, 95.83333)
+scale = Vector2(1.6666666, 1.6666666)
 stream = ExtResource("4_b7xaf")
 autoplay = true
-max_distance = 4096.0
 
 [node name="Platforms" type="Node2D" parent="." unique_id=1470403436]
 
@@ -219,3 +346,17 @@ scale = Vector2(3.9869134, 4.2126174)
 texture = ExtResource("4_vwijp")
 region_enabled = true
 region_rect = Rect2(0, 374, 1108, 214)
+
+[node name="StateManager" type="Node" parent="." unique_id=1294907531]
+
+[node name="PlayerWall" type="Node2D" parent="." unique_id=1095678110]
+
+[node name="player_b" type="StaticBody2D" parent="PlayerWall" unique_id=227139264]
+unique_name_in_owner = true
+
+[node name="player_b2" type="CollisionShape2D" parent="PlayerWall/player_b" unique_id=372516120]
+unique_name_in_owner = true
+position = Vector2(4, -22)
+shape = SubResource("RectangleShape2D_e2sto")
+
+[node name="PlayerUI" parent="." unique_id=230016080 instance=ExtResource("8_vxxub")]
