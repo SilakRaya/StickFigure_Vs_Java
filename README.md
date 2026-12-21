@@ -45,6 +45,13 @@ You are a stick figure trapped inside a mysterious digital world, where **the la
 | Operators | |
 | Arrays | 
 
+## 🧑‍💻 Programming
+- [x40Arcade](https://github.com/SobrepenaKenneth) - Lead Programmer
+
+## 🎨 Art / UI / Animation
+- [x40Arcade](https://github.com/SobrepenaKenneth) - Artist and Animator
+- [Kyle Acosta](https://github.com/christiankyleacosta-maker) - Artist and Animator
+
 <div align="center">
   
 ## If you wish to learn more or help us make this work you can view our wiki here!
