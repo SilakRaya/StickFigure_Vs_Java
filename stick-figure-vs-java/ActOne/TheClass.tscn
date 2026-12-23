@@ -11,7 +11,7 @@
 [ext_resource type="PackedScene" uid="uid://cpek4m3e25op8" path="res://ActOne/PaintBuckets/paint_buckets.tscn" id="10_77yb0"]
 
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_ne8rg"]
-size = Vector2(1160.5, 161)
+size = Vector2(10324.625, 161)
 
 [sub_resource type="Animation" id="Animation_ne8rg"]
 resource_name = "CraneAnimation"
@@ -122,9 +122,6 @@ _data = {
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_ixa4c"]
 size = Vector2(2381.5, 123.5)
 
-[sub_resource type="RectangleShape2D" id="RectangleShape2D_77vl8"]
-size = Vector2(66, 1018)
-
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_vwijp"]
 size = Vector2(989.9999, 128)
 
@@ -213,22 +210,7 @@ text = "(31, -251)"
 unique_name_in_owner = true
 
 [node name="CollisionShape2D" type="CollisionShape2D" parent="lasers/Lasers" unique_id=85766138]
-position = Vector2(1615, 1751)
-shape = SubResource("RectangleShape2D_ne8rg")
-debug_color = Color(0.8595472, 0.3304529, 0.40302303, 0.41960785)
-
-[node name="CollisionShape2D2" type="CollisionShape2D" parent="lasers/Lasers" unique_id=698747728]
-position = Vector2(3374, 1759)
-shape = SubResource("RectangleShape2D_ne8rg")
-debug_color = Color(0.8595472, 0.3304529, 0.40302303, 0.41960785)
-
-[node name="CollisionShape2D3" type="CollisionShape2D" parent="lasers/Lasers" unique_id=1543800752]
-position = Vector2(5283, 1751)
-shape = SubResource("RectangleShape2D_ne8rg")
-debug_color = Color(0.8595472, 0.3304529, 0.40302303, 0.41960785)
-
-[node name="CollisionShape2D4" type="CollisionShape2D" parent="lasers/Lasers" unique_id=993288032]
-position = Vector2(8682, 1759)
+position = Vector2(2685.3125, 1115)
 shape = SubResource("RectangleShape2D_ne8rg")
 debug_color = Color(0.8595472, 0.3304529, 0.40302303, 0.41960785)
 
@@ -277,11 +259,6 @@ region_rect = Rect2(0, 0, 1074, 355)
 position = Vector2(72.25, 622.25)
 shape = SubResource("RectangleShape2D_ixa4c")
 debug_color = Color(0.69661945, 0.45566624, 0.018185146, 0.41960785)
-
-[node name="CollisionShape2D2" type="CollisionShape2D" parent="Platforms/StaticBody2D" unique_id=525912361]
-position = Vector2(-1083, 62)
-shape = SubResource("RectangleShape2D_77vl8")
-debug_color = Color(0.76408046, 0.44808072, 0.103072114, 0.41960785)
 
 [node name="StaticBody2D2" type="StaticBody2D" parent="Platforms" unique_id=1170934601]
 position = Vector2(104, 16)

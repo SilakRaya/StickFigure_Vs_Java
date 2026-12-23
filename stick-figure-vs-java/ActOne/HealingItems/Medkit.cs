@@ -4,9 +4,9 @@ using System;
 public partial class Medkit : Node2D
 {
 	private Sprite2D _sprite;
+	private Sprite2D _healthUI;
 	private Area2D _area;
 	private float _heal = 10f;
-	private Label _label;
 	
 	private Stickfigure _playerInRange = null;
 	private bool _isUsed = false;
@@ -15,13 +15,13 @@ public partial class Medkit : Node2D
 	public override void _Ready()
 	{
 		_sprite = GetNode<Sprite2D>("MedkitImage");
+		_healthUI = GetNode<Sprite2D>("HealthUI");
 		_area = GetNode<Area2D>("Area2D");
-		_label = GetNode<Label>("%Label");
 		
 		_area.BodyEntered += OnBodyEntered;
 		_area.BodyExited += OnBodyExited;
 		
-		_label.Visible = false;
+		_healthUI.Visible = false;
 		_sprite.Visible = true;
 	}
 	
@@ -43,7 +43,7 @@ public partial class Medkit : Node2D
 		
 		if (body is Stickfigure stickfigure) {
 			_playerInRange = stickfigure;
-			_label.Visible = true;
+			_healthUI.Visible = true;
 		}
 		
 	}
@@ -53,7 +53,7 @@ public partial class Medkit : Node2D
 		if (body == _playerInRange)
 		{
 			_playerInRange = null;
-			_label.Visible = false;
+			_healthUI.Visible = false;
 		}
 	}
 
@@ -61,13 +61,14 @@ public partial class Medkit : Node2D
 	{
 		_isUsed = true;
 		_sprite.Visible = false;
-		_label.Visible = false;
+		_healthUI.Visible = false;
 		_area.SetDeferred(Area2D.PropertyName.Monitoring, false);
 	}
 	
 	public void EnabledMedkit()
 	{
 		_isUsed = false;
+		_healthUI.Visible = true;
 		_sprite.Visible = true;
 		_area.SetDeferred(Area2D.PropertyName.Monitoring, true);
 	}

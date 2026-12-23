@@ -2,6 +2,7 @@
 
 [ext_resource type="Script" uid="uid://gbergn0v8qry" path="res://ActOne/HealingItems/Medkit.cs" id="1_2fany"]
 [ext_resource type="Texture2D" uid="uid://beeg1wkgpiuv0" path="res://icon.svg" id="1_ss2sc"]
+[ext_resource type="Texture2D" uid="uid://r0kwpk8a0sud" path="res://ActOne/Assets/ActOneUI.png" id="3_ep45v"]
 
 [sub_resource type="CircleShape2D" id="CircleShape2D_6iles"]
 radius = 273.01648
@@ -20,12 +21,9 @@ unique_name_in_owner = true
 self_modulate = Color(0.26188645, 0.82025737, 3.85046e-07, 1)
 texture = ExtResource("1_ss2sc")
 
-[node name="Label" type="Label" parent="." unique_id=1070542489]
+[node name="HealthUI" type="Sprite2D" parent="." unique_id=1624288252]
 unique_name_in_owner = true
-offset_left = -136.0
-offset_top = -147.0
-offset_right = 143.0
-offset_bottom = -93.0
-theme_override_colors/font_color = Color(0, 0, 0, 1)
-theme_override_font_sizes/font_size = 39
-text = "Press F To heal"
+position = Vector2(160, -139)
+texture = ExtResource("3_ep45v")
+region_enabled = true
+region_rect = Rect2(18, 364, 187, 162)
