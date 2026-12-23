@@ -1,0 +1,19 @@
+[gd_scene format=3 uid="uid://cpek4m3e25op8"]
+
+[ext_resource type="Script" uid="uid://dhraehy8tjh6a" path="res://ActOne/PaintBuckets/PaintBuckets.cs" id="1_2mo0h"]
+[ext_resource type="Texture2D" uid="uid://beeg1wkgpiuv0" path="res://icon.svg" id="1_v718c"]
+
+[sub_resource type="CircleShape2D" id="CircleShape2D_j76ay"]
+radius = 313.51715
+
+[node name="PaintBuckets" type="Node2D" unique_id=649099836]
+script = ExtResource("1_2mo0h")
+
+[node name="Paints" type="Sprite2D" parent="." unique_id=1153338971]
+texture = ExtResource("1_v718c")
+
+[node name="Area2D" type="Area2D" parent="." unique_id=446137195]
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Area2D" unique_id=2144866028]
+shape = SubResource("CircleShape2D_j76ay")
+debug_color = Color(0.6752782, 0.50030893, 0.22944361, 0.41960785)

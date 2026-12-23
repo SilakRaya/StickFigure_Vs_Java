@@ -3,16 +3,15 @@
 [ext_resource type="Script" uid="uid://bki611ie3tyfo" path="res://ActOne/the_class.gd" id="1_e2sto"]
 [ext_resource type="Script" uid="uid://c240hswjr0hud" path="res://ActOne/crane_cutscene.gd" id="2_77vl8"]
 [ext_resource type="PackedScene" uid="uid://h1awaavsf8n1" path="res://StickFigure/stickfigure.tscn" id="2_ixa4c"]
-[ext_resource type="Texture2D" uid="uid://beeg1wkgpiuv0" path="res://icon.svg" id="2_k4h8a"]
 [ext_resource type="PackedScene" uid="uid://ixm4ahra8hu2" path="res://ActOne/Assets/Crane_2/Crane_2.tscn" id="2_ne8rg"]
 [ext_resource type="Script" uid="uid://cga2xdo681v80" path="res://ActOne/HurtBox.cs" id="3_k4h8a"]
 [ext_resource type="AudioStream" uid="uid://dua2vusraeyk0" path="res://Ost/TheClass.wav" id="4_b7xaf"]
 [ext_resource type="Texture2D" uid="uid://b0wpivm1qeu5i" path="res://ActOne/Assets/TheClassBG.png" id="4_vwijp"]
 [ext_resource type="PackedScene" uid="uid://bht65vc3dwxin" path="res://ActOne/HealingItems/Medkit.tscn" id="5_ne8rg"]
-[ext_resource type="PackedScene" uid="uid://dxgooie6m1h7g" path="res://StickFigure/player_ui.tscn" id="8_vxxub"]
+[ext_resource type="PackedScene" uid="uid://cpek4m3e25op8" path="res://ActOne/PaintBuckets/paint_buckets.tscn" id="10_77yb0"]
 
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_ne8rg"]
-size = Vector2(400, 161)
+size = Vector2(1160.5, 161)
 
 [sub_resource type="Animation" id="Animation_ne8rg"]
 resource_name = "CraneAnimation"
@@ -127,10 +126,7 @@ size = Vector2(2381.5, 123.5)
 size = Vector2(66, 1018)
 
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_vwijp"]
-size = Vector2(656, 128)
-
-[sub_resource type="RectangleShape2D" id="RectangleShape2D_k4h8a"]
-size = Vector2(1665, 128)
+size = Vector2(989.9999, 128)
 
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_e2sto"]
 size = Vector2(543, 151)
@@ -140,10 +136,10 @@ script = ExtResource("1_e2sto")
 
 [node name="ColorRect" type="ColorRect" parent="." unique_id=1815897359]
 offset_left = -2608.0
-offset_top = -1448.0
-offset_right = 4784.0
-offset_bottom = 1464.0
-metadata/_edit_lock_ = true
+offset_top = -2378.0
+offset_right = 9420.0
+offset_bottom = 2715.0
+color = Color(0.96857667, 0.92168134, 0.6180314, 1)
 
 [node name="DevNotes" type="Control" parent="." unique_id=2023447617]
 layout_mode = 3
@@ -170,6 +166,16 @@ offset_bottom = 308.0
 theme_override_colors/font_color = Color(0, 0, 0, 1)
 theme_override_font_sizes/font_size = 57
 text = "(WASD) - To move"
+
+[node name="Label" type="Label" parent="DevNotes/Label" unique_id=1993118851]
+layout_mode = 0
+offset_left = 6722.0
+offset_top = -72.0
+offset_right = 7234.0
+offset_bottom = 20.0
+theme_override_colors/font_color = Color(0, 0, 0, 1)
+theme_override_font_sizes/font_size = 57
+text = "Paint Buckets here to change color"
 
 [node name="Label5" type="Label" parent="DevNotes" unique_id=130685253]
 layout_mode = 0
@@ -207,37 +213,24 @@ text = "(31, -251)"
 unique_name_in_owner = true
 
 [node name="CollisionShape2D" type="CollisionShape2D" parent="lasers/Lasers" unique_id=85766138]
-position = Vector2(1464, 720)
+position = Vector2(1615, 1751)
 shape = SubResource("RectangleShape2D_ne8rg")
 debug_color = Color(0.8595472, 0.3304529, 0.40302303, 0.41960785)
 
 [node name="CollisionShape2D2" type="CollisionShape2D" parent="lasers/Lasers" unique_id=698747728]
-position = Vector2(2520, 720)
+position = Vector2(3374, 1759)
 shape = SubResource("RectangleShape2D_ne8rg")
 debug_color = Color(0.8595472, 0.3304529, 0.40302303, 0.41960785)
 
 [node name="CollisionShape2D3" type="CollisionShape2D" parent="lasers/Lasers" unique_id=1543800752]
-position = Vector2(3576, 720)
+position = Vector2(5283, 1751)
 shape = SubResource("RectangleShape2D_ne8rg")
 debug_color = Color(0.8595472, 0.3304529, 0.40302303, 0.41960785)
 
-[node name="laser_sprite" type="Sprite2D" parent="lasers/Lasers" unique_id=1720688077]
-self_modulate = Color(1, 0.15686275, 0.4392157, 1)
-position = Vector2(1464, 704)
-scale = Vector2(3.25, 1)
-texture = ExtResource("2_k4h8a")
-
-[node name="laser_sprite2" type="Sprite2D" parent="lasers/Lasers" unique_id=1700450182]
-self_modulate = Color(1, 0.15686275, 0.4392157, 1)
-position = Vector2(2521, 704)
-scale = Vector2(3.1093729, 1)
-texture = ExtResource("2_k4h8a")
-
-[node name="laser_sprite3" type="Sprite2D" parent="lasers/Lasers" unique_id=76731231]
-self_modulate = Color(1, 0.15686275, 0.4392157, 1)
-position = Vector2(3577.0002, 702)
-scale = Vector2(3.109375, 1)
-texture = ExtResource("2_k4h8a")
+[node name="CollisionShape2D4" type="CollisionShape2D" parent="lasers/Lasers" unique_id=993288032]
+position = Vector2(8682, 1759)
+shape = SubResource("RectangleShape2D_ne8rg")
+debug_color = Color(0.8595472, 0.3304529, 0.40302303, 0.41960785)
 
 [node name="Crane_Cutscene" type="Node2D" parent="." unique_id=811516079]
 position = Vector2(-627, -884)
@@ -294,42 +287,51 @@ debug_color = Color(0.76408046, 0.44808072, 0.103072114, 0.41960785)
 position = Vector2(104, 16)
 metadata/_edit_group_ = true
 
-[node name="Icon" type="Sprite2D" parent="Platforms/StaticBody2D2" unique_id=1333453790]
-position = Vector2(1888.0001, 622)
-scale = Vector2(5.125, 1)
-texture = ExtResource("2_k4h8a")
+[node name="Ground" type="Sprite2D" parent="Platforms/StaticBody2D2" unique_id=1757545084]
+position = Vector2(2347.0002, 1107)
+scale = Vector2(0.9439014, 3.5374997)
+texture = ExtResource("4_vwijp")
+region_enabled = true
+region_rect = Rect2(0, 0, 1074, 355)
 
 [node name="CollisionShape2D" type="CollisionShape2D" parent="Platforms/StaticBody2D2" unique_id=616373356]
-position = Vector2(1888, 624)
+position = Vector2(2356, 624)
+scale = Vector2(0.99999994, 0.99999994)
 shape = SubResource("RectangleShape2D_vwijp")
 debug_color = Color(0.6626833, 0.5061525, 0.1973035, 0.41960785)
 
-[node name="StaticBody2D3" type="StaticBody2D" parent="Platforms" unique_id=830462943]
-position = Vector2(1160, 16)
+[node name="StaticBody2D3" type="StaticBody2D" parent="Platforms" unique_id=163536065]
+position = Vector2(1850, 24)
 metadata/_edit_group_ = true
 
-[node name="Icon" type="Sprite2D" parent="Platforms/StaticBody2D3" unique_id=1584090283]
-position = Vector2(1888.0001, 622)
-scale = Vector2(5.125, 1)
-texture = ExtResource("2_k4h8a")
+[node name="Ground" type="Sprite2D" parent="Platforms/StaticBody2D3" unique_id=1338528026]
+position = Vector2(2347.0002, 1107)
+scale = Vector2(0.9439014, 3.5374997)
+texture = ExtResource("4_vwijp")
+region_enabled = true
+region_rect = Rect2(0, 0, 1074, 355)
 
-[node name="CollisionShape2D" type="CollisionShape2D" parent="Platforms/StaticBody2D3" unique_id=368162764]
-position = Vector2(1888, 624)
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Platforms/StaticBody2D3" unique_id=1384570113]
+position = Vector2(2356, 624)
+scale = Vector2(0.99999994, 0.99999994)
 shape = SubResource("RectangleShape2D_vwijp")
 debug_color = Color(0.6626833, 0.5061525, 0.1973035, 0.41960785)
 
-[node name="StaticBody2D4" type="StaticBody2D" parent="Platforms" unique_id=1199824056]
-position = Vector2(1160, 16)
+[node name="StaticBody2D4" type="StaticBody2D" parent="Platforms" unique_id=1230848197]
+position = Vector2(6563, 0)
+metadata/_edit_group_ = true
 
-[node name="Icon" type="Sprite2D" parent="Platforms/StaticBody2D4" unique_id=776794952]
-position = Vector2(3448, 624)
-scale = Vector2(13, 1)
-texture = ExtResource("2_k4h8a")
+[node name="Ground" type="Sprite2D" parent="Platforms/StaticBody2D4" unique_id=1006359550]
+position = Vector2(40.000004, 1132.375)
+scale = Vector2(2.2602422, 3.6204224)
+texture = ExtResource("4_vwijp")
+region_enabled = true
+region_rect = Rect2(0, 0, 1074, 355)
 
-[node name="CollisionShape2D" type="CollisionShape2D" parent="Platforms/StaticBody2D4" unique_id=286609785]
-position = Vector2(3447.5, 624)
-shape = SubResource("RectangleShape2D_k4h8a")
-debug_color = Color(0.7747468, 0.4381285, 0.15401852, 0.41960785)
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Platforms/StaticBody2D4" unique_id=245297234]
+position = Vector2(72.25, 622.25)
+shape = SubResource("RectangleShape2D_ixa4c")
+debug_color = Color(0.69661945, 0.45566624, 0.018185146, 0.41960785)
 
 [node name="HurtBox" type="Node" parent="." unique_id=866969879]
 script = ExtResource("3_k4h8a")
@@ -359,4 +361,5 @@ unique_name_in_owner = true
 position = Vector2(4, -22)
 shape = SubResource("RectangleShape2D_e2sto")
 
-[node name="PlayerUI" parent="." unique_id=230016080 instance=ExtResource("8_vxxub")]
+[node name="PaintBuckets" parent="." unique_id=649099836 instance=ExtResource("10_77yb0")]
+position = Vector2(6563, 288)

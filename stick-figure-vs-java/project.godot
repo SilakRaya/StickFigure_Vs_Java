@@ -30,6 +30,10 @@ window/stretch/aspect="expand"
 
 project/assembly_name="StickFigure_Vs_Java"
 
+[editor]
+
+movie_writer/movie_file="C:/Users/kenne/OneDrive/Desktop/StickFigure_Vs_Java/stick-figure-vs-java/test.avi"
+
 [editor_plugins]
 
 enabled=PackedStringArray("res://addons/csharp_editor_mod/plugin.cfg")
@@ -37,10 +41,12 @@ enabled=PackedStringArray("res://addons/csharp_editor_mod/plugin.cfg")
 [file_customization]
 
 folder_colors={
-"res://ActOne/": "red",
-"res://MainMenu/": "yellow",
-"res://Ost/": "pink",
-"res://StickFigure/": "orange"
+"res://ActOne/": "orange",
+"res://Character_Creation/": "green",
+"res://MainMenu/": "teal",
+"res://Ost/": "blue",
+"res://StickFigure/": "purple",
+"res://addons/": "yellow"
 }
 
 [input]
