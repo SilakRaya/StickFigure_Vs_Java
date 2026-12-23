@@ -9,6 +9,7 @@
 [ext_resource type="Texture2D" uid="uid://b0wpivm1qeu5i" path="res://ActOne/Assets/TheClassBG.png" id="4_vwijp"]
 [ext_resource type="PackedScene" uid="uid://bht65vc3dwxin" path="res://ActOne/HealingItems/Medkit.tscn" id="5_ne8rg"]
 [ext_resource type="PackedScene" uid="uid://cpek4m3e25op8" path="res://ActOne/PaintBuckets/paint_buckets.tscn" id="10_77yb0"]
+[ext_resource type="PackedScene" uid="uid://cbyyxw1qbmmcu" path="res://Coding_Mechanics/java_editor.tscn" id="10_j76ay"]
 
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_ne8rg"]
 size = Vector2(10324.625, 161)
@@ -340,3 +341,6 @@ shape = SubResource("RectangleShape2D_e2sto")
 
 [node name="PaintBuckets" parent="." unique_id=649099836 instance=ExtResource("10_77yb0")]
 position = Vector2(6563, 288)
+
+[node name="JavaEditor" parent="." unique_id=878498270 node_paths=PackedStringArray("_stickfigure") instance=ExtResource("10_j76ay")]
+_stickfigure = NodePath("../Player")

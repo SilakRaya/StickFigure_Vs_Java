@@ -3,7 +3,6 @@
 [ext_resource type="Script" uid="uid://dfmywyfmfy36d" path="res://StickFigure/Stickfigure.cs" id="1_tjcls"]
 [ext_resource type="PackedScene" uid="uid://dxgooie6m1h7g" path="res://StickFigure/player_ui.tscn" id="3_kyp4i"]
 [ext_resource type="Texture2D" uid="uid://beeg1wkgpiuv0" path="res://icon.svg" id="3_qppxw"]
-[ext_resource type="PackedScene" uid="uid://cbyyxw1qbmmcu" path="res://Coding_Mechanics/java_editor.tscn" id="4_lmnyd"]
 
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_k1mol"]
 size = Vector2(64, 265.25)
@@ -26,5 +25,3 @@ debug_color = Color(0.9773124, 0, 0.408769, 0.41960785)
 
 [node name="PlayerUI" parent="." unique_id=230016080 node_paths=PackedStringArray("_player") instance=ExtResource("3_kyp4i")]
 _player = NodePath("..")
-
-[node name="JavaEditor" parent="." unique_id=878498270 instance=ExtResource("4_lmnyd")]

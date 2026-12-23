@@ -104,11 +104,23 @@ public partial class Stickfigure : CharacterBody2D
 		}
 	}
 
+	// Displays the current status of the stick figure
 	public void DisplayStatus()
 	{
 		GD.Print($"Name : {StickfigureName}");
 		GD.Print($"Color : {StickfigureColor}");
 		GD.Print($"Health : {Health}");
 		GD.Print($"Stamina : {Stamina}");
+	}
+
+	// Disable controls for the stick figure
+	public void DisableControls()
+	{
+		SetPhysicsProcess(false);
+	}
+
+	public void EnableControls()
+	{
+		SetPhysicsProcess(true);
 	}
 }
