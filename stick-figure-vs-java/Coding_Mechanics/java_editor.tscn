@@ -126,6 +126,7 @@ offset_left = 21.0
 offset_top = 381.0
 offset_right = 449.0
 offset_bottom = 621.0
+theme_override_colors/default_color = Color(0, 0, 0, 1)
 
 [node name="AnimationPlayer" type="AnimationPlayer" parent="." unique_id=863251139]
 unique_name_in_owner = true

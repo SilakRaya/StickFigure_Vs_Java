@@ -32,7 +32,7 @@ project/assembly_name="StickFigure_Vs_Java"
 
 [editor]
 
-movie_writer/movie_file="C:/Users/kenne/OneDrive/Desktop/StickFigure_Vs_Java/stick-figure-vs-java/test.avi"
+movie_writer/movie_file="C:/Users/kenne/OneDrive/Desktop/StickFigure_Vs_Java/Documentation/Decemeber23_26.avi"
 
 [editor_plugins]
 
@@ -45,8 +45,10 @@ folder_colors={
 "res://Character_Creation/": "green",
 "res://Coding_Mechanics/": "pink",
 "res://MainMenu/": "teal",
+"res://MainMenuRework/": "yellow",
 "res://Ost/": "blue",
 "res://StickFigure/": "purple",
+"res://UI/": "pink",
 "res://addons/": "yellow"
 }
 
