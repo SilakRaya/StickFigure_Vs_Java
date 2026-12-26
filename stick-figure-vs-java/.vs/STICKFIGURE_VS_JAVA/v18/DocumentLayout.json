@@ -3,20 +3,12 @@
   "WorkspaceRootPath": "C:\\Users\\kenne\\OneDrive\\Desktop\\StickFigure_Vs_Java\\stick-figure-vs-java\\",
   "Documents": [
     {
-      "AbsoluteMoniker": "D:0:0:{CE754FE1-4243-49A4-ACC0-A99F324EF591}|StickFigure_Vs_Java.csproj|c:\\users\\kenne\\onedrive\\desktop\\stickfigure_vs_java\\stick-figure-vs-java\\stickfigure\\inputcomponent.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{CE754FE1-4243-49A4-ACC0-A99F324EF591}|StickFigure_Vs_Java.csproj|solutionrelative:stickfigure\\inputcomponent.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{CE754FE1-4243-49A4-ACC0-A99F324EF591}|StickFigure_Vs_Java.csproj|c:\\users\\kenne\\onedrive\\desktop\\stickfigure_vs_java\\stick-figure-vs-java\\actone\\healingitems\\medkit.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CE754FE1-4243-49A4-ACC0-A99F324EF591}|StickFigure_Vs_Java.csproj|solutionrelative:actone\\healingitems\\medkit.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{CE754FE1-4243-49A4-ACC0-A99F324EF591}|StickFigure_Vs_Java.csproj|c:\\users\\kenne\\onedrive\\desktop\\stickfigure_vs_java\\stick-figure-vs-java\\stickfigure\\gravitycomponent.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{CE754FE1-4243-49A4-ACC0-A99F324EF591}|StickFigure_Vs_Java.csproj|solutionrelative:stickfigure\\gravitycomponent.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{CE754FE1-4243-49A4-ACC0-A99F324EF591}|StickFigure_Vs_Java.csproj|c:\\users\\kenne\\onedrive\\desktop\\stickfigure_vs_java\\stick-figure-vs-java\\stickfigure\\jumpcomponent.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{CE754FE1-4243-49A4-ACC0-A99F324EF591}|StickFigure_Vs_Java.csproj|solutionrelative:stickfigure\\jumpcomponent.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{CE754FE1-4243-49A4-ACC0-A99F324EF591}|StickFigure_Vs_Java.csproj|c:\\users\\kenne\\onedrive\\desktop\\stickfigure_vs_java\\stick-figure-vs-java\\stickfigure\\movementcomponent.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{CE754FE1-4243-49A4-ACC0-A99F324EF591}|StickFigure_Vs_Java.csproj|solutionrelative:stickfigure\\movementcomponent.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{CE754FE1-4243-49A4-ACC0-A99F324EF591}|StickFigure_Vs_Java.csproj|c:\\users\\kenne\\onedrive\\desktop\\stickfigure_vs_java\\stick-figure-vs-java\\ui\\playerui.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CE754FE1-4243-49A4-ACC0-A99F324EF591}|StickFigure_Vs_Java.csproj|solutionrelative:ui\\playerui.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
       "AbsoluteMoniker": "D:0:0:{CE754FE1-4243-49A4-ACC0-A99F324EF591}|StickFigure_Vs_Java.csproj|c:\\users\\kenne\\onedrive\\desktop\\stickfigure_vs_java\\stick-figure-vs-java\\stickfigure\\player.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
@@ -30,73 +22,45 @@
       "DocumentGroups": [
         {
           "DockedWidth": 200,
-          "SelectedChildIndex": 0,
+          "SelectedChildIndex": 1,
           "Children": [
             {
               "$type": "Document",
-              "DocumentIndex": 0,
-              "Title": "InputComponent.cs",
-              "DocumentMoniker": "C:\\Users\\kenne\\OneDrive\\Desktop\\StickFigure_Vs_Java\\stick-figure-vs-java\\StickFigure\\InputComponent.cs",
-              "RelativeDocumentMoniker": "StickFigure\\InputComponent.cs",
-              "ToolTip": "C:\\Users\\kenne\\OneDrive\\Desktop\\StickFigure_Vs_Java\\stick-figure-vs-java\\StickFigure\\InputComponent.cs",
-              "RelativeToolTip": "StickFigure\\InputComponent.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAMAAAAoAAAAAAAAAA==",
+              "DocumentIndex": 1,
+              "Title": "PlayerUi.cs",
+              "DocumentMoniker": "C:\\Users\\kenne\\OneDrive\\Desktop\\StickFigure_Vs_Java\\stick-figure-vs-java\\UI\\PlayerUi.cs",
+              "RelativeDocumentMoniker": "UI\\PlayerUi.cs",
+              "ToolTip": "C:\\Users\\kenne\\OneDrive\\Desktop\\StickFigure_Vs_Java\\stick-figure-vs-java\\UI\\PlayerUi.cs",
+              "RelativeToolTip": "UI\\PlayerUi.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAQAAABUAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-12-26T12:12:33.997Z",
+              "WhenOpened": "2026-12-26T13:01:28.772Z",
               "EditorCaption": "",
               "OwnerCaption": "%2"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 1,
-              "Title": "GravityComponent.cs",
-              "DocumentMoniker": "C:\\Users\\kenne\\OneDrive\\Desktop\\StickFigure_Vs_Java\\stick-figure-vs-java\\StickFigure\\GravityComponent.cs",
-              "RelativeDocumentMoniker": "StickFigure\\GravityComponent.cs",
-              "ToolTip": "C:\\Users\\kenne\\OneDrive\\Desktop\\StickFigure_Vs_Java\\stick-figure-vs-java\\StickFigure\\GravityComponent.cs",
-              "RelativeToolTip": "StickFigure\\GravityComponent.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAMAAAAoAAAAAAAAAA==",
+              "DocumentIndex": 0,
+              "Title": "Medkit.cs",
+              "DocumentMoniker": "C:\\Users\\kenne\\OneDrive\\Desktop\\StickFigure_Vs_Java\\stick-figure-vs-java\\ActOne\\HealingItems\\Medkit.cs",
+              "RelativeDocumentMoniker": "ActOne\\HealingItems\\Medkit.cs",
+              "ToolTip": "C:\\Users\\kenne\\OneDrive\\Desktop\\StickFigure_Vs_Java\\stick-figure-vs-java\\ActOne\\HealingItems\\Medkit.cs",
+              "RelativeToolTip": "ActOne\\HealingItems\\Medkit.cs",
+              "ViewState": "AgIAAAwAAAAAAAAAAAAAAC0AAAAgAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-12-26T12:11:46.391Z",
+              "WhenOpened": "2026-12-26T13:00:58.032Z",
               "EditorCaption": "",
               "OwnerCaption": "%2"
             },
             {
               "$type": "Document",
               "DocumentIndex": 2,
-              "Title": "JumpComponent.cs",
-              "DocumentMoniker": "C:\\Users\\kenne\\OneDrive\\Desktop\\StickFigure_Vs_Java\\stick-figure-vs-java\\StickFigure\\JumpComponent.cs",
-              "RelativeDocumentMoniker": "StickFigure\\JumpComponent.cs",
-              "ToolTip": "C:\\Users\\kenne\\OneDrive\\Desktop\\StickFigure_Vs_Java\\stick-figure-vs-java\\StickFigure\\JumpComponent.cs",
-              "RelativeToolTip": "StickFigure\\JumpComponent.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAMAAAAoAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-12-26T12:11:44.76Z",
-              "EditorCaption": "",
-              "OwnerCaption": "%2"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 3,
-              "Title": "MovementComponent.cs",
-              "DocumentMoniker": "C:\\Users\\kenne\\OneDrive\\Desktop\\StickFigure_Vs_Java\\stick-figure-vs-java\\StickFigure\\MovementComponent.cs",
-              "RelativeDocumentMoniker": "StickFigure\\MovementComponent.cs",
-              "ToolTip": "C:\\Users\\kenne\\OneDrive\\Desktop\\StickFigure_Vs_Java\\stick-figure-vs-java\\StickFigure\\MovementComponent.cs",
-              "RelativeToolTip": "StickFigure\\MovementComponent.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAMAAAAoAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-12-26T12:11:42.622Z",
-              "EditorCaption": "",
-              "OwnerCaption": "%2"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 4,
               "Title": "Player.cs",
               "DocumentMoniker": "C:\\Users\\kenne\\OneDrive\\Desktop\\StickFigure_Vs_Java\\stick-figure-vs-java\\StickFigure\\Player.cs",
               "RelativeDocumentMoniker": "StickFigure\\Player.cs",
               "ToolTip": "C:\\Users\\kenne\\OneDrive\\Desktop\\StickFigure_Vs_Java\\stick-figure-vs-java\\StickFigure\\Player.cs",
               "RelativeToolTip": "StickFigure\\Player.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAMAAAAAAAAAAAAAAA==",
+              "ViewState": "AgIAACcAAAAAAAAAAAAAAAMAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2026-12-26T12:10:13.264Z",
               "EditorCaption": "",

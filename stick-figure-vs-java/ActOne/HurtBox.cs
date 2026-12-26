@@ -1,6 +1,10 @@
 using Godot;
 using System;
 
+// Current version - 12-26-26 @x40Arcade
+// [CHANGES]
+// - switched Stickfiguret to Player
+// - Line 26 has been disabled for now as well
 public partial class HurtBox : Node
 {
 	private Area2D _area;
@@ -17,10 +21,10 @@ public partial class HurtBox : Node
 	
 	private void OnBodyEntered(Node body) 
 	{
-		if (body is Stickfigure stickfigure)
+		if (body is Player stickfigure)
 		{
 			GD.Print($"{stickfigure.StickfigureName} diad to a laser!");
-			stickfigure.Damage(damage);
+			//stickfigure.Damage(damage);
 			
 			_player = GetNode<CharacterBody2D>("%Player");
 			_player.Position = new Vector2(31, -251);

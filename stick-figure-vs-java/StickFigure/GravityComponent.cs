@@ -5,7 +5,7 @@ using System;
 // This class is responsible for falling
 public partial class GravityComponent : Node
 {
-	[Export] public float Gravity = 900.0f;
+	[Export] public float Gravity = 1500.0f;
 
 	public void ApplyGravity(CharacterBody2D body, double delta) {
 		if (!body.IsOnFloor()) {

@@ -2,7 +2,7 @@
 
 [ext_resource type="Script" uid="uid://bki611ie3tyfo" path="res://ActOne/the_class.gd" id="1_e2sto"]
 [ext_resource type="Script" uid="uid://c240hswjr0hud" path="res://ActOne/crane_cutscene.gd" id="2_77vl8"]
-[ext_resource type="PackedScene" uid="uid://h1awaavsf8n1" path="res://StickFigure/stickfigure.tscn" id="2_ixa4c"]
+[ext_resource type="PackedScene" uid="uid://h1awaavsf8n1" path="res://StickFigure/Player.tscn" id="2_ixa4c"]
 [ext_resource type="PackedScene" uid="uid://ixm4ahra8hu2" path="res://ActOne/Assets/Crane_2/Crane_2.tscn" id="2_ne8rg"]
 [ext_resource type="Script" uid="uid://cga2xdo681v80" path="res://ActOne/HurtBox.cs" id="3_k4h8a"]
 [ext_resource type="AudioStream" uid="uid://dua2vusraeyk0" path="res://Ost/TheClass.wav" id="4_b7xaf"]

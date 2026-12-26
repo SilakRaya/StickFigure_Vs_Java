@@ -16,9 +16,6 @@ public partial class Player : CharacterBody2D
 	public string StickfigureName { get; set; }
 
 	[Export]
-	public float Health { get; set; } = 100.0f;
-
-	[Export]
 	public float Stamina { get; set; }
 
 	[Export]
@@ -30,6 +27,7 @@ public partial class Player : CharacterBody2D
 	private MovementComponent _movement;
 	private JumpComponent _jump;
 	private GravityComponent _gravity;
+	private HealthComponent _health;
 
 	//private Node2D _visuals;
 	//private AnimationPlayer _anim;
@@ -49,6 +47,7 @@ public partial class Player : CharacterBody2D
 		_movement = GetNode<MovementComponent>("MovementComponent");
 		_jump = GetNode<JumpComponent>("JumpComponent");
 		_gravity = GetNode<GravityComponent>("GravityComponent");
+		_health = GetNode<HealthComponent>("HealthComponent");
 
 		//if (string.IsNullOrEmpty(StickfigureName))
 		//{
@@ -68,7 +67,7 @@ public partial class Player : CharacterBody2D
 		_movement.Move(this, direction, delta);
 
 
-        MoveAndSlide();
+		MoveAndSlide();
 	}
 
 	// Disable controls for the stick figure

@@ -5,8 +5,8 @@ using System;
 // This class is responsible for movement in X - Axis
 public partial class MovementComponent : Node
 {
-	[Export] public float Speed = 250.0f;
-	[Export] public float Acceleration = 1200.0f;
+	[Export] public float Speed = 900.0f;
+	[Export] public float Acceleration = 1900.0f;
 
 	public void Move(CharacterBody2D body, float direction, double delta) {
 		float targetSpeed = direction * Speed;

@@ -11,7 +11,7 @@ public partial class JavaEditor : Control
 	private AnimationPlayer _anim;
 	
 	// Get the stickfigure
-	[Export] private Stickfigure _stickfigure;
+	[Export] private Player _stickfigure;
 	
 	// Editor attributes
 	private CodeEdit _codeEdit;

@@ -5,7 +5,7 @@ using System;
 // This class is responsible for the Y - axis
 public partial class JumpComponent : Node
 {
-	[Export] public float JumpVelocity = 400.0f;
+	[Export] public float JumpVelocity = 900.0f;
 
 	public void Jump(CharacterBody2D body, bool jumpPressed) {
 		if (jumpPressed && body.IsOnFloor()) {
