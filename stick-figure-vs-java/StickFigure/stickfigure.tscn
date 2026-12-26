@@ -1,27 +1,53 @@
 [gd_scene format=3 uid="uid://h1awaavsf8n1"]
 
-[ext_resource type="Script" uid="uid://dfmywyfmfy36d" path="res://StickFigure/Stickfigure.cs" id="1_tjcls"]
+[ext_resource type="Script" uid="uid://dfmywyfmfy36d" path="res://StickFigure/Player.cs" id="1_tjcls"]
 [ext_resource type="PackedScene" uid="uid://dxgooie6m1h7g" path="res://UI/player_ui.tscn" id="3_kyp4i"]
 [ext_resource type="Texture2D" uid="uid://beeg1wkgpiuv0" path="res://icon.svg" id="3_qppxw"]
+[ext_resource type="Script" uid="uid://b013mj3g6xuu7" path="res://StickFigure/MovementComponent.cs" id="4_035gx"]
+[ext_resource type="Script" uid="uid://bqour6wgsarbu" path="res://StickFigure/InputComponent.cs" id="5_fwhjq"]
+[ext_resource type="Script" uid="uid://t01ae1vp841s" path="res://StickFigure/JumpComponent.cs" id="6_00o4d"]
+[ext_resource type="Script" uid="uid://cdofenaxkc2go" path="res://StickFigure/GravityComponent.cs" id="7_duapb"]
 
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_k1mol"]
 size = Vector2(64, 265.25)
 
 [node name="Player" type="CharacterBody2D" unique_id=743474034]
 script = ExtResource("1_tjcls")
+StickfigureName = null
+Health = null
+Stamina = null
+StickfigureColor = null
+
+[node name="Visuals" type="Node2D" parent="." unique_id=195681957]
+
+[node name="Icon" type="Sprite2D" parent="Visuals" unique_id=1907051878]
+scale = Vector2(0.49218753, 2.0703125)
+texture = ExtResource("3_qppxw")
+
+[node name="PlayerUI" parent="Visuals" unique_id=230016080 node_paths=PackedStringArray("_player") instance=ExtResource("3_kyp4i")]
+_player = NodePath("../..")
 
 [node name="Camera2D" type="Camera2D" parent="." unique_id=2052936547]
 offset = Vector2(0, -200)
 zoom = Vector2(0.36, 0.36)
-
-[node name="Icon" type="Sprite2D" parent="." unique_id=1907051878]
-scale = Vector2(0.49218753, 2.0703125)
-texture = ExtResource("3_qppxw")
 
 [node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=1519782726]
 position = Vector2(0, 0.625)
 shape = SubResource("RectangleShape2D_k1mol")
 debug_color = Color(0.9773124, 0, 0.408769, 0.41960785)
 
-[node name="PlayerUI" parent="." unique_id=230016080 node_paths=PackedStringArray("_player") instance=ExtResource("3_kyp4i")]
-_player = NodePath("..")
+[node name="MovementComponent" type="Node" parent="." unique_id=150298177]
+unique_name_in_owner = true
+script = ExtResource("4_035gx")
+
+[node name="InputComponent" type="Node" parent="." unique_id=506230242]
+unique_name_in_owner = true
+script = ExtResource("5_fwhjq")
+
+[node name="JumpComponent" type="Node" parent="." unique_id=1166425704]
+unique_name_in_owner = true
+script = ExtResource("6_00o4d")
+
+[node name="GravityComponent" type="Node" parent="." unique_id=1912298726]
+unique_name_in_owner = true
+script = ExtResource("7_duapb")
