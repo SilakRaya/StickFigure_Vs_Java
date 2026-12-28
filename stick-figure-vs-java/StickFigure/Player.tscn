@@ -1,8 +1,7 @@
 [gd_scene format=3 uid="uid://h1awaavsf8n1"]
 
 [ext_resource type="Script" uid="uid://dfmywyfmfy36d" path="res://StickFigure/Player.cs" id="1_7h7tw"]
-[ext_resource type="Texture2D" uid="uid://beeg1wkgpiuv0" path="res://icon.svg" id="2_d07a2"]
-[ext_resource type="PackedScene" uid="uid://dxgooie6m1h7g" path="res://UI/player_ui.tscn" id="3_1pcfd"]
+[ext_resource type="PackedScene" uid="uid://eyf0x8pcboy" path="res://StickFigure/IdleTest/IdleTest.tscn" id="2_7h7tw"]
 [ext_resource type="Script" uid="uid://b013mj3g6xuu7" path="res://StickFigure/MovementComponent.cs" id="4_brlyi"]
 [ext_resource type="Script" uid="uid://bqour6wgsarbu" path="res://StickFigure/InputComponent.cs" id="5_xm5s3"]
 [ext_resource type="Script" uid="uid://t01ae1vp841s" path="res://StickFigure/JumpComponent.cs" id="6_odn5g"]
@@ -10,25 +9,22 @@
 [ext_resource type="Script" uid="uid://rxr52hd6do2f" path="res://StickFigure/HealthComponent.cs" id="8_d07a2"]
 
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_k1mol"]
-size = Vector2(64, 265.25)
+size = Vector2(100, 352)
 
 [node name="Player" type="CharacterBody2D" unique_id=743474034]
 script = ExtResource("1_7h7tw")
 
 [node name="Visuals" type="Node2D" parent="." unique_id=195681957]
 
-[node name="Icon" type="Sprite2D" parent="Visuals" unique_id=1907051878]
-scale = Vector2(0.49218753, 2.0703125)
-texture = ExtResource("2_d07a2")
-
-[node name="PlayerUI" parent="Visuals" unique_id=230016080 instance=ExtResource("3_1pcfd")]
+[node name="IdleTest" parent="Visuals" unique_id=46643955 instance=ExtResource("2_7h7tw")]
+position = Vector2(-632, -352)
 
 [node name="Camera2D" type="Camera2D" parent="." unique_id=2052936547]
 offset = Vector2(0, -200)
 zoom = Vector2(0.36, 0.36)
 
 [node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=1519782726]
-position = Vector2(0, 0.625)
+position = Vector2(0, 2)
 shape = SubResource("RectangleShape2D_k1mol")
 debug_color = Color(0.9773124, 0, 0.408769, 0.41960785)
 

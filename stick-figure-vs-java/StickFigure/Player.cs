@@ -15,6 +15,15 @@ public partial class Player : CharacterBody2D
 	[Export]
 	public string StickfigureName { get; set; }
 
+	// 12/28/26 @x40Arcade
+	// --
+	[Export]
+	public bool ToggleUI = true;
+	
+	private Node2D _idleTest;
+	
+	private Node2D _playerUI;
+	// --
 	[Export]
 	public float Stamina { get; set; }
 
@@ -48,7 +57,11 @@ public partial class Player : CharacterBody2D
 		_jump = GetNode<JumpComponent>("JumpComponent");
 		_gravity = GetNode<GravityComponent>("GravityComponent");
 		_health = GetNode<HealthComponent>("HealthComponent");
+		_playerUI = GetNode<Node2D>("PlayerUI");
 
+		// 12/28/26
+		
+		
 		//if (string.IsNullOrEmpty(StickfigureName))
 		//{
 		//	StickfigureName = "Bob";
@@ -65,8 +78,6 @@ public partial class Player : CharacterBody2D
 		_jump.Jump(this, _input.IsJumpPressed());
 
 		_movement.Move(this, direction, delta);
-
-
 		MoveAndSlide();
 	}
 
