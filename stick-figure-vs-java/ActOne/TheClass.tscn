@@ -1,26 +1,134 @@
 [gd_scene format=3 uid="uid://ckqp1ihldgdyp"]
 
-[ext_resource type="PackedScene" uid="uid://h1awaavsf8n1" path="res://StickFigure/stickfigure.tscn" id="2_ixa4c"]
-[ext_resource type="Texture2D" uid="uid://beeg1wkgpiuv0" path="res://icon.svg" id="2_k4h8a"]
+[ext_resource type="Script" uid="uid://bki611ie3tyfo" path="res://ActOne/the_class.gd" id="1_e2sto"]
+[ext_resource type="Script" uid="uid://c240hswjr0hud" path="res://ActOne/crane_cutscene.gd" id="2_77vl8"]
+[ext_resource type="PackedScene" uid="uid://h1awaavsf8n1" path="res://StickFigure/Player.tscn" id="2_ixa4c"]
+[ext_resource type="PackedScene" uid="uid://ixm4ahra8hu2" path="res://ActOne/Assets/Crane_2/Crane_2.tscn" id="2_ne8rg"]
 [ext_resource type="Script" uid="uid://cga2xdo681v80" path="res://ActOne/HurtBox.cs" id="3_k4h8a"]
-[ext_resource type="AudioStream" uid="uid://dua2vusraeyk0" path="res://Ost/TheClass.wav" id="4_b7xaf"]
+[ext_resource type="Texture2D" uid="uid://b0wpivm1qeu5i" path="res://ActOne/Assets/TheClassBG.png" id="4_vwijp"]
+[ext_resource type="PackedScene" uid="uid://bht65vc3dwxin" path="res://ActOne/HealingItems/Medkit.tscn" id="5_ne8rg"]
+[ext_resource type="PackedScene" uid="uid://cbyyxw1qbmmcu" path="res://Coding_Mechanics/java_editor.tscn" id="10_j76ay"]
 
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_ne8rg"]
-size = Vector2(400, 161)
+size = Vector2(10324.625, 161)
+
+[sub_resource type="Animation" id="Animation_ne8rg"]
+resource_name = "CraneAnimation"
+length = 2.0
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath("Crane_2:position")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"times": PackedFloat32Array(0, 2, 2.2666667, 2.5),
+"transitions": PackedFloat32Array(1, 1, 1, 1),
+"update": 0,
+"values": [Vector2(-1182, 0), Vector2(-14.5, 0), Vector2(0, 0), Vector2(-14.5, 0)]
+}
+tracks/1/type = "value"
+tracks/1/imported = false
+tracks/1/enabled = true
+tracks/1/path = NodePath("%CraneCamera:zoom")
+tracks/1/interp = 1
+tracks/1/loop_wrap = true
+tracks/1/keys = {
+"times": PackedFloat32Array(0, 0.7212, 2),
+"transitions": PackedFloat32Array(1, 1, 1),
+"update": 0,
+"values": [Vector2(0.3, 0.3), Vector2(0.285, 0.285), Vector2(0.445, 0.445)]
+}
+
+[sub_resource type="Animation" id="Animation_vwijp"]
+resource_name = "Crane_Halt"
+length = 1.36
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath("Crane_2:position")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"times": PackedFloat32Array(0, 0.26, 0.62999994),
+"transitions": PackedFloat32Array(1, 1, 1),
+"update": 0,
+"values": [Vector2(-14.5, 0), Vector2(0, 0), Vector2(-14.5, 0)]
+}
+
+[sub_resource type="Animation" id="Animation_vxxub"]
+resource_name = "Crane_Idle"
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath("Crane_2:SelectedAnimation")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 1,
+"values": ["idle"]
+}
+
+[sub_resource type="Animation" id="Animation_77vl8"]
+length = 0.001
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath("Crane_2:position")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 0,
+"values": [Vector2(-1182, 0)]
+}
+tracks/1/type = "value"
+tracks/1/imported = false
+tracks/1/enabled = true
+tracks/1/path = NodePath("Crane_2:SelectedAnimation")
+tracks/1/interp = 1
+tracks/1/loop_wrap = true
+tracks/1/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 1,
+"values": ["hatch_move"]
+}
+tracks/2/type = "value"
+tracks/2/imported = false
+tracks/2/enabled = true
+tracks/2/path = NodePath("%CraneCamera:zoom")
+tracks/2/interp = 1
+tracks/2/loop_wrap = true
+tracks/2/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 0,
+"values": [Vector2(0.3, 0.3)]
+}
+
+[sub_resource type="AnimationLibrary" id="AnimationLibrary_vwijp"]
+_data = {
+&"Crane_Enter": SubResource("Animation_ne8rg"),
+&"Crane_Halt": SubResource("Animation_vwijp"),
+&"Crane_Idle": SubResource("Animation_vxxub"),
+&"RESET": SubResource("Animation_77vl8")
+}
 
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_ixa4c"]
 size = Vector2(2381.5, 123.5)
 
-[sub_resource type="RectangleShape2D" id="RectangleShape2D_77vl8"]
-size = Vector2(66, 1018)
-
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_vwijp"]
-size = Vector2(656, 128)
+size = Vector2(989.9999, 128)
 
-[sub_resource type="RectangleShape2D" id="RectangleShape2D_k4h8a"]
-size = Vector2(1665, 128)
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_e2sto"]
+size = Vector2(543, 151)
 
 [node name="TheClass" type="Node2D" unique_id=1822180838]
+script = ExtResource("1_e2sto")
 
 [node name="DevNotes" type="Control" parent="." unique_id=2023447617]
 layout_mode = 3
@@ -34,17 +142,29 @@ offset_left = 1168.0
 offset_top = 288.0
 offset_right = 1733.0
 offset_bottom = 380.0
+theme_override_colors/font_color = Color(0, 0, 0, 1)
 theme_override_font_sizes/font_size = 57
 text = "(SpaceBar) - To Jump"
 
 [node name="Label" type="Label" parent="DevNotes" unique_id=1619815806]
 layout_mode = 0
-offset_left = -680.0
-offset_top = 312.0
-offset_right = -168.0
-offset_bottom = 404.0
+offset_left = 168.0
+offset_top = 216.0
+offset_right = 680.0
+offset_bottom = 308.0
+theme_override_colors/font_color = Color(0, 0, 0, 1)
 theme_override_font_sizes/font_size = 57
 text = "(WASD) - To move"
+
+[node name="Label" type="Label" parent="DevNotes/Label" unique_id=1993118851]
+layout_mode = 0
+offset_left = 6722.0
+offset_top = -72.0
+offset_right = 7234.0
+offset_bottom = 20.0
+theme_override_colors/font_color = Color(0, 0, 0, 1)
+theme_override_font_sizes/font_size = 57
+text = "Paint Buckets here to change color"
 
 [node name="Label5" type="Label" parent="DevNotes" unique_id=130685253]
 layout_mode = 0
@@ -52,6 +172,7 @@ offset_left = 208.0
 offset_top = 312.0
 offset_right = 720.0
 offset_bottom = 404.0
+theme_override_colors/font_color = Color(0, 0, 0, 1)
 theme_override_font_sizes/font_size = 57
 text = "(Shift) - To sprint"
 
@@ -61,6 +182,7 @@ offset_left = -944.0
 offset_top = -230.0
 offset_right = -84.0
 offset_bottom = -138.0
+theme_override_colors/font_color = Color(0, 0, 0, 1)
 theme_override_font_sizes/font_size = 52
 text = "After tracing the player falls here"
 
@@ -70,6 +192,7 @@ offset_left = -88.0
 offset_top = -496.0
 offset_right = 138.0
 offset_bottom = -404.0
+theme_override_colors/font_color = Color(0, 0, 0, 1)
 theme_override_font_sizes/font_size = 52
 text = "(31, -251)"
 
@@ -79,108 +202,127 @@ text = "(31, -251)"
 unique_name_in_owner = true
 
 [node name="CollisionShape2D" type="CollisionShape2D" parent="lasers/Lasers" unique_id=85766138]
-position = Vector2(1464, 720)
+position = Vector2(2685.3125, 1115)
 shape = SubResource("RectangleShape2D_ne8rg")
 debug_color = Color(0.8595472, 0.3304529, 0.40302303, 0.41960785)
 
-[node name="CollisionShape2D2" type="CollisionShape2D" parent="lasers/Lasers" unique_id=698747728]
-position = Vector2(2520, 720)
-shape = SubResource("RectangleShape2D_ne8rg")
-debug_color = Color(0.8595472, 0.3304529, 0.40302303, 0.41960785)
+[node name="Crane_Cutscene" type="Node2D" parent="." unique_id=811516079]
+position = Vector2(-627, -884)
+scale = Vector2(2, 2)
+script = ExtResource("2_77vl8")
 
-[node name="CollisionShape2D3" type="CollisionShape2D" parent="lasers/Lasers" unique_id=1543800752]
-position = Vector2(3576, 720)
-shape = SubResource("RectangleShape2D_ne8rg")
-debug_color = Color(0.8595472, 0.3304529, 0.40302303, 0.41960785)
+[node name="Crane_2" parent="Crane_Cutscene" unique_id=1525529676 instance=ExtResource("2_ne8rg")]
+position = Vector2(-1182, 0)
+SelectedAnimation = "hatch_move"
 
-[node name="laser_sprite" type="Sprite2D" parent="lasers/Lasers" unique_id=1720688077]
-self_modulate = Color(1, 0.15686275, 0.4392157, 1)
-position = Vector2(1464, 704)
-scale = Vector2(3.25, 1)
-texture = ExtResource("2_k4h8a")
+[node name="CraneCamera" type="Camera2D" parent="Crane_Cutscene" unique_id=492029287]
+unique_name_in_owner = true
+position = Vector2(327, 373)
+zoom = Vector2(0.3, 0.3)
 
-[node name="laser_sprite2" type="Sprite2D" parent="lasers/Lasers" unique_id=1700450182]
-self_modulate = Color(1, 0.15686275, 0.4392157, 1)
-position = Vector2(2521, 704)
-scale = Vector2(3.1093729, 1)
-texture = ExtResource("2_k4h8a")
-
-[node name="laser_sprite3" type="Sprite2D" parent="lasers/Lasers" unique_id=76731231]
-self_modulate = Color(1, 0.15686275, 0.4392157, 1)
-position = Vector2(3577.0002, 702)
-scale = Vector2(3.109375, 1)
-texture = ExtResource("2_k4h8a")
+[node name="CraneAnimation" type="AnimationPlayer" parent="Crane_Cutscene" unique_id=200653605]
+unique_name_in_owner = true
+libraries/ = SubResource("AnimationLibrary_vwijp")
 
 [node name="Player" parent="." unique_id=743474034 instance=ExtResource("2_ixa4c")]
 unique_name_in_owner = true
-position = Vector2(31, -251)
-
-[node name="AudioStreamPlayer2D" type="AudioStreamPlayer2D" parent="Player" unique_id=948834708]
-position = Vector2(-31, 251)
-stream = ExtResource("4_b7xaf")
-autoplay = true
-max_distance = 4096.0
+position = Vector2(-2, -253)
+scale = Vector2(1.2, 1.2)
 
 [node name="Platforms" type="Node2D" parent="." unique_id=1470403436]
 
 [node name="StaticBody2D" type="StaticBody2D" parent="Platforms" unique_id=1515404053]
 metadata/_edit_group_ = true
 
-[node name="Icon" type="Sprite2D" parent="Platforms/StaticBody2D" unique_id=1709608826]
-position = Vector2(67.75, 621.00006)
-scale = Vector2(18.550781, 1)
-texture = ExtResource("2_k4h8a")
+[node name="Ground" type="Sprite2D" parent="Platforms/StaticBody2D" unique_id=2036718434]
+position = Vector2(40.000004, 1132.375)
+scale = Vector2(2.2602422, 3.6204224)
+texture = ExtResource("4_vwijp")
+region_enabled = true
+region_rect = Rect2(0, 0, 1074, 355)
 
 [node name="CollisionShape2D" type="CollisionShape2D" parent="Platforms/StaticBody2D" unique_id=1379020787]
 position = Vector2(72.25, 622.25)
 shape = SubResource("RectangleShape2D_ixa4c")
 debug_color = Color(0.69661945, 0.45566624, 0.018185146, 0.41960785)
 
-[node name="CollisionShape2D2" type="CollisionShape2D" parent="Platforms/StaticBody2D" unique_id=525912361]
-position = Vector2(-1083, 62)
-shape = SubResource("RectangleShape2D_77vl8")
-debug_color = Color(0.76408046, 0.44808072, 0.103072114, 0.41960785)
-
 [node name="StaticBody2D2" type="StaticBody2D" parent="Platforms" unique_id=1170934601]
 position = Vector2(104, 16)
 metadata/_edit_group_ = true
 
-[node name="Icon" type="Sprite2D" parent="Platforms/StaticBody2D2" unique_id=1333453790]
-position = Vector2(1888.0001, 622)
-scale = Vector2(5.125, 1)
-texture = ExtResource("2_k4h8a")
+[node name="Ground" type="Sprite2D" parent="Platforms/StaticBody2D2" unique_id=1757545084]
+position = Vector2(2347.0002, 1107)
+scale = Vector2(0.9439014, 3.5374997)
+texture = ExtResource("4_vwijp")
+region_enabled = true
+region_rect = Rect2(0, 0, 1074, 355)
 
 [node name="CollisionShape2D" type="CollisionShape2D" parent="Platforms/StaticBody2D2" unique_id=616373356]
-position = Vector2(1888, 624)
+position = Vector2(2356, 624)
+scale = Vector2(0.99999994, 0.99999994)
 shape = SubResource("RectangleShape2D_vwijp")
 debug_color = Color(0.6626833, 0.5061525, 0.1973035, 0.41960785)
 
-[node name="StaticBody2D3" type="StaticBody2D" parent="Platforms" unique_id=830462943]
-position = Vector2(1160, 16)
+[node name="StaticBody2D3" type="StaticBody2D" parent="Platforms" unique_id=163536065]
+position = Vector2(1850, 24)
 metadata/_edit_group_ = true
 
-[node name="Icon" type="Sprite2D" parent="Platforms/StaticBody2D3" unique_id=1584090283]
-position = Vector2(1888.0001, 622)
-scale = Vector2(5.125, 1)
-texture = ExtResource("2_k4h8a")
+[node name="Ground" type="Sprite2D" parent="Platforms/StaticBody2D3" unique_id=1338528026]
+position = Vector2(2347.0002, 1107)
+scale = Vector2(0.9439014, 3.5374997)
+texture = ExtResource("4_vwijp")
+region_enabled = true
+region_rect = Rect2(0, 0, 1074, 355)
 
-[node name="CollisionShape2D" type="CollisionShape2D" parent="Platforms/StaticBody2D3" unique_id=368162764]
-position = Vector2(1888, 624)
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Platforms/StaticBody2D3" unique_id=1384570113]
+position = Vector2(2356, 624)
+scale = Vector2(0.99999994, 0.99999994)
 shape = SubResource("RectangleShape2D_vwijp")
 debug_color = Color(0.6626833, 0.5061525, 0.1973035, 0.41960785)
 
-[node name="StaticBody2D4" type="StaticBody2D" parent="Platforms" unique_id=1199824056]
-position = Vector2(1160, 16)
+[node name="StaticBody2D4" type="StaticBody2D" parent="Platforms" unique_id=1230848197]
+position = Vector2(6563, 0)
+metadata/_edit_group_ = true
 
-[node name="Icon" type="Sprite2D" parent="Platforms/StaticBody2D4" unique_id=776794952]
-position = Vector2(3448, 624)
-scale = Vector2(13, 1)
-texture = ExtResource("2_k4h8a")
+[node name="Ground" type="Sprite2D" parent="Platforms/StaticBody2D4" unique_id=1006359550]
+position = Vector2(40.000004, 1132.375)
+scale = Vector2(2.2602422, 3.6204224)
+texture = ExtResource("4_vwijp")
+region_enabled = true
+region_rect = Rect2(0, 0, 1074, 355)
 
-[node name="CollisionShape2D" type="CollisionShape2D" parent="Platforms/StaticBody2D4" unique_id=286609785]
-position = Vector2(3447.5, 624)
-shape = SubResource("RectangleShape2D_k4h8a")
-debug_color = Color(0.7747468, 0.4381285, 0.15401852, 0.41960785)
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Platforms/StaticBody2D4" unique_id=245297234]
+position = Vector2(72.25, 622.25)
+shape = SubResource("RectangleShape2D_ixa4c")
+debug_color = Color(0.69661945, 0.45566624, 0.018185146, 0.41960785)
 
 [node name="HurtBox" type="Node" parent="." unique_id=866969879]
 script = ExtResource("3_k4h8a")
+
+[node name="Medkit" parent="." unique_id=1292315728 instance=ExtResource("5_ne8rg")]
+unique_name_in_owner = true
+position = Vector2(-656, 400)
+
+[node name="Bg1" type="Node2D" parent="." unique_id=703731961]
+
+[node name="Sprite2D" type="Sprite2D" parent="Bg1" unique_id=281129020]
+position = Vector2(-34.000004, -1287.0001)
+scale = Vector2(3.9869134, 4.2126174)
+texture = ExtResource("4_vwijp")
+region_enabled = true
+region_rect = Rect2(0, 374, 1108, 214)
+
+[node name="StateManager" type="Node" parent="." unique_id=1294907531]
+
+[node name="PlayerWall" type="Node2D" parent="." unique_id=1095678110]
+
+[node name="player_b" type="StaticBody2D" parent="PlayerWall" unique_id=227139264]
+unique_name_in_owner = true
+
+[node name="player_b2" type="CollisionShape2D" parent="PlayerWall/player_b" unique_id=372516120]
+unique_name_in_owner = true
+position = Vector2(4, -22)
+shape = SubResource("RectangleShape2D_e2sto")
+
+[node name="JavaEditor" parent="." unique_id=878498270 node_paths=PackedStringArray("_stickfigure") instance=ExtResource("10_j76ay")]
+_stickfigure = NodePath("../Player")

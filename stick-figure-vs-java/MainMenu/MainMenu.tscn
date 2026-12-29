@@ -2,7 +2,7 @@
 
 [ext_resource type="Script" uid="uid://btpkugjdn5jhq" path="res://MainMenu/MainMenu.cs" id="1_b76km"]
 [ext_resource type="PackedScene" uid="uid://poichh4wa64d" path="res://MainMenu/New folder/main_menu.tscn" id="1_cruaa"]
-[ext_resource type="AudioStream" uid="uid://behx2e6618nc8" path="res://Ost/Main_Menu.wav" id="2_b76km"]
+[ext_resource type="AudioStream" uid="uid://b7h5bq3l0mriy" path="res://Ost/Unknown_Melodies.mp3" id="3_b76km"]
 
 [node name="MainMenu" type="Control" unique_id=526905204]
 layout_mode = 3
@@ -24,7 +24,7 @@ scale = Vector2(2, 2)
 
 [node name="AudioStreamPlayer2D" type="AudioStreamPlayer2D" parent="." unique_id=344119346]
 position = Vector2(366, 519)
-stream = ExtResource("2_b76km")
+stream = ExtResource("3_b76km")
 autoplay = true
 
 [node name="CenterContainer2" type="CenterContainer" parent="." unique_id=2128829435]

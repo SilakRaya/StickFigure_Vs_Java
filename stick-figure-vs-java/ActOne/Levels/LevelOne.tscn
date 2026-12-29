@@ -1,0 +1,45 @@
+[gd_scene format=3 uid="uid://cscrsqge0s37t"]
+
+[ext_resource type="PackedScene" uid="uid://h1awaavsf8n1" path="res://StickFigure/Player.tscn" id="1_l2xjk"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_vl8vr"]
+size = Vector2(4718, 135)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_qqqxf"]
+size = Vector2(150, 861)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_l2xjk"]
+size = Vector2(161.5, 813.5)
+
+[node name="LevelOne" type="Node2D" unique_id=1577021000]
+
+[node name="ColorRect" type="ColorRect" parent="." unique_id=1330076835]
+offset_left = -3513.0
+offset_top = -1156.0
+offset_right = 5171.0
+offset_bottom = 2046.0
+
+[node name="Player" parent="." unique_id=743474034 instance=ExtResource("1_l2xjk")]
+position = Vector2(536, 303)
+ToggleUI = false
+
+[node name="StaticBody2D" type="StaticBody2D" parent="." unique_id=849879745]
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="StaticBody2D" unique_id=609521760]
+position = Vector2(965, 734.5)
+shape = SubResource("RectangleShape2D_vl8vr")
+
+[node name="CollisionShape2D2" type="CollisionShape2D" parent="StaticBody2D" unique_id=675730014]
+position = Vector2(-1322, 365)
+shape = SubResource("RectangleShape2D_qqqxf")
+
+[node name="CollisionShape2D3" type="CollisionShape2D" parent="StaticBody2D" unique_id=693294098]
+position = Vector2(3244.75, 402.75)
+shape = SubResource("RectangleShape2D_l2xjk")
+
+[node name="Label" type="Label" parent="." unique_id=815096736]
+offset_right = 40.0
+offset_bottom = 23.0
+theme_override_colors/font_color = Color(0, 0, 0, 1)
+theme_override_font_sizes/font_size = 119
+text = "Level One"
