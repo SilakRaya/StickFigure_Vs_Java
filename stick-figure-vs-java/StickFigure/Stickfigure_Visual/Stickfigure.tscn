@@ -15,7 +15,7 @@ region_enabled = true
 
 [node name="head" type="Node2D" parent="." unique_id=221681044]
 z_index = 1
-position = Vector2(154, 113)
+position = Vector2(188, 108)
 
 [node name="instance26" type="Sprite2D" parent="head" unique_id=953644850]
 texture = ExtResource("atlas_texture_0")
@@ -28,7 +28,7 @@ position = Vector2(151, 268)
 [node name="instance29" type="Sprite2D" parent="instance28" unique_id=1487039972]
 texture = ExtResource("atlas_texture_0")
 region_enabled = true
-region_rect = Rect2(0, 0, 101, 291)
+region_rect = Rect2(1809, 0, 73, 291)
 
 [node name="instance31" type="Node2D" parent="." unique_id=729913160]
 position = Vector2(151, 268)
@@ -36,7 +36,7 @@ position = Vector2(151, 268)
 [node name="instance32" type="Sprite2D" parent="instance31" unique_id=2146274859]
 texture = ExtResource("atlas_texture_0")
 region_enabled = true
-region_rect = Rect2(0, 0, 101, 291)
+region_rect = Rect2(1809, 0, 73, 291)
 
 [node name="instance33" type="Node2D" parent="." unique_id=1057624215]
 position = Vector2(151, 268)
@@ -44,7 +44,7 @@ position = Vector2(151, 268)
 [node name="instance34" type="Sprite2D" parent="instance33" unique_id=1343534515]
 texture = ExtResource("atlas_texture_0")
 region_enabled = true
-region_rect = Rect2(0, 0, 101, 291)
+region_rect = Rect2(1809, 0, 73, 291)
 
 [node name="instance35" type="Node2D" parent="." unique_id=351049803]
 position = Vector2(151, 268)
@@ -52,7 +52,7 @@ position = Vector2(151, 268)
 [node name="instance36" type="Sprite2D" parent="instance35" unique_id=376435110]
 texture = ExtResource("atlas_texture_0")
 region_enabled = true
-region_rect = Rect2(0, 0, 101, 291)
+region_rect = Rect2(1809, 0, 73, 291)
 
 [node name="instance37" type="Node2D" parent="." unique_id=1573625805]
 position = Vector2(151, 268)
@@ -60,7 +60,7 @@ position = Vector2(151, 268)
 [node name="instance38" type="Sprite2D" parent="instance37" unique_id=889729118]
 texture = ExtResource("atlas_texture_0")
 region_enabled = true
-region_rect = Rect2(0, 0, 101, 291)
+region_rect = Rect2(1809, 0, 73, 291)
 
 [node name="instance39" type="Node2D" parent="." unique_id=2080450928]
 position = Vector2(151, 268)
@@ -68,7 +68,7 @@ position = Vector2(151, 268)
 [node name="instance40" type="Sprite2D" parent="instance39" unique_id=2061156366]
 texture = ExtResource("atlas_texture_0")
 region_enabled = true
-region_rect = Rect2(0, 0, 101, 291)
+region_rect = Rect2(1809, 0, 73, 291)
 
 [node name="instance42" type="Node2D" parent="." unique_id=305362533]
 position = Vector2(151, 268)
@@ -76,7 +76,7 @@ position = Vector2(151, 268)
 [node name="instance43" type="Sprite2D" parent="instance42" unique_id=1535317707]
 texture = ExtResource("atlas_texture_0")
 region_enabled = true
-region_rect = Rect2(0, 0, 101, 291)
+region_rect = Rect2(1809, 0, 73, 291)
 
 [node name="instance44" type="Node2D" parent="." unique_id=541723809]
 position = Vector2(151, 268)
@@ -84,7 +84,7 @@ position = Vector2(151, 268)
 [node name="instance45" type="Sprite2D" parent="instance44" unique_id=2106206845]
 texture = ExtResource("atlas_texture_0")
 region_enabled = true
-region_rect = Rect2(0, 0, 101, 291)
+region_rect = Rect2(1809, 0, 73, 291)
 
 [node name="instance46" type="Node2D" parent="." unique_id=2047079580]
 position = Vector2(151, 268)
@@ -92,7 +92,7 @@ position = Vector2(151, 268)
 [node name="instance47" type="Sprite2D" parent="instance46" unique_id=1075361190]
 texture = ExtResource("atlas_texture_0")
 region_enabled = true
-region_rect = Rect2(0, 0, 101, 291)
+region_rect = Rect2(1809, 0, 73, 291)
 
 [node name="instance48" type="Node2D" parent="." unique_id=1368582237]
 position = Vector2(151, 268)
@@ -100,7 +100,7 @@ position = Vector2(151, 268)
 [node name="instance49" type="Sprite2D" parent="instance48" unique_id=344215549]
 texture = ExtResource("atlas_texture_0")
 region_enabled = true
-region_rect = Rect2(0, 0, 101, 291)
+region_rect = Rect2(1809, 0, 73, 291)
 
 [node name="instance50" type="Node2D" parent="." unique_id=1432533344]
 position = Vector2(151, 268)
@@ -108,7 +108,7 @@ position = Vector2(151, 268)
 [node name="instance51" type="Sprite2D" parent="instance50" unique_id=1786726175]
 texture = ExtResource("atlas_texture_0")
 region_enabled = true
-region_rect = Rect2(0, 0, 101, 291)
+region_rect = Rect2(1809, 0, 73, 291)
 
 [node name="instance52" type="Node2D" parent="." unique_id=38142898]
 position = Vector2(151, 268)
@@ -116,7 +116,7 @@ position = Vector2(151, 268)
 [node name="instance53" type="Sprite2D" parent="instance52" unique_id=1795239468]
 texture = ExtResource("atlas_texture_0")
 region_enabled = true
-region_rect = Rect2(0, 0, 101, 291)
+region_rect = Rect2(1809, 0, 73, 291)
 
 [node name="instance54" type="Node2D" parent="." unique_id=945588324]
 position = Vector2(151, 268)
@@ -124,7 +124,7 @@ position = Vector2(151, 268)
 [node name="instance55" type="Sprite2D" parent="instance54" unique_id=1173302299]
 texture = ExtResource("atlas_texture_0")
 region_enabled = true
-region_rect = Rect2(0, 0, 101, 291)
+region_rect = Rect2(1809, 0, 73, 291)
 
 [node name="instance56" type="Node2D" parent="." unique_id=1248572835]
 position = Vector2(151, 268)
@@ -132,7 +132,7 @@ position = Vector2(151, 268)
 [node name="instance57" type="Sprite2D" parent="instance56" unique_id=994022652]
 texture = ExtResource("atlas_texture_0")
 region_enabled = true
-region_rect = Rect2(0, 0, 101, 291)
+region_rect = Rect2(1809, 0, 73, 291)
 
 [node name="instance58" type="Node2D" parent="." unique_id=1497251950]
 position = Vector2(151, 268)
@@ -140,7 +140,7 @@ position = Vector2(151, 268)
 [node name="instance59" type="Sprite2D" parent="instance58" unique_id=660458675]
 texture = ExtResource("atlas_texture_0")
 region_enabled = true
-region_rect = Rect2(0, 0, 101, 291)
+region_rect = Rect2(1809, 0, 73, 291)
 
 [node name="instance61" type="Node2D" parent="." unique_id=471414661]
 position = Vector2(151, 268)
@@ -148,7 +148,7 @@ position = Vector2(151, 268)
 [node name="instance62" type="Sprite2D" parent="instance61" unique_id=1431049796]
 texture = ExtResource("atlas_texture_0")
 region_enabled = true
-region_rect = Rect2(0, 0, 101, 291)
+region_rect = Rect2(1809, 0, 73, 291)
 
 [node name="instance63" type="Node2D" parent="." unique_id=500302159]
 position = Vector2(151, 268)
@@ -156,7 +156,7 @@ position = Vector2(151, 268)
 [node name="instance64" type="Sprite2D" parent="instance63" unique_id=1800890514]
 texture = ExtResource("atlas_texture_0")
 region_enabled = true
-region_rect = Rect2(0, 0, 101, 291)
+region_rect = Rect2(1809, 0, 73, 291)
 
 [node name="instance65" type="Node2D" parent="." unique_id=826314857]
 position = Vector2(151, 268)
@@ -164,7 +164,7 @@ position = Vector2(151, 268)
 [node name="instance66" type="Sprite2D" parent="instance65" unique_id=427565364]
 texture = ExtResource("atlas_texture_0")
 region_enabled = true
-region_rect = Rect2(0, 0, 101, 291)
+region_rect = Rect2(1809, 0, 73, 291)
 
 [node name="instance67" type="Node2D" parent="." unique_id=1465814443]
 position = Vector2(151, 268)
@@ -172,7 +172,7 @@ position = Vector2(151, 268)
 [node name="instance68" type="Sprite2D" parent="instance67" unique_id=1453910378]
 texture = ExtResource("atlas_texture_0")
 region_enabled = true
-region_rect = Rect2(0, 0, 101, 291)
+region_rect = Rect2(1809, 0, 73, 291)
 
 [node name="instance69" type="Node2D" parent="." unique_id=203966430]
 position = Vector2(151, 268)
@@ -180,391 +180,345 @@ position = Vector2(151, 268)
 [node name="instance70" type="Sprite2D" parent="instance69" unique_id=325011762]
 texture = ExtResource("atlas_texture_0")
 region_enabled = true
-region_rect = Rect2(0, 0, 101, 291)
+region_rect = Rect2(1809, 0, 73, 291)
 
 [node name="instance72" type="Node2D" parent="." unique_id=879159296]
-position = Vector2(151, 268)
+visible = false
 
 [node name="instance73" type="Sprite2D" parent="instance72" unique_id=967137820]
-texture = ExtResource("atlas_texture_0")
+visible = false
 region_enabled = true
-region_rect = Rect2(0, 0, 101, 291)
 
 [node name="instance74" type="Node2D" parent="." unique_id=1307895165]
-position = Vector2(151, 268)
+visible = false
 
 [node name="instance75" type="Sprite2D" parent="instance74" unique_id=673187944]
-texture = ExtResource("atlas_texture_0")
+visible = false
 region_enabled = true
-region_rect = Rect2(0, 0, 101, 291)
 
 [node name="instance76" type="Node2D" parent="." unique_id=291234764]
-position = Vector2(151, 268)
+visible = false
 
 [node name="instance77" type="Sprite2D" parent="instance76" unique_id=519703704]
-texture = ExtResource("atlas_texture_0")
+visible = false
 region_enabled = true
-region_rect = Rect2(0, 0, 101, 291)
 
 [node name="instance79" type="Node2D" parent="." unique_id=306914851]
-position = Vector2(151, 268)
+visible = false
 
 [node name="instance80" type="Sprite2D" parent="instance79" unique_id=1136204231]
-texture = ExtResource("atlas_texture_0")
+visible = false
 region_enabled = true
-region_rect = Rect2(0, 0, 101, 291)
 
 [node name="instance81" type="Node2D" parent="." unique_id=1441349591]
-position = Vector2(151, 268)
+visible = false
 
 [node name="instance82" type="Sprite2D" parent="instance81" unique_id=649385809]
-texture = ExtResource("atlas_texture_0")
+visible = false
 region_enabled = true
-region_rect = Rect2(0, 0, 101, 291)
 
 [node name="instance83" type="Node2D" parent="." unique_id=1107785309]
-position = Vector2(151, 268)
+visible = false
 
 [node name="instance84" type="Sprite2D" parent="instance83" unique_id=1628194815]
-texture = ExtResource("atlas_texture_0")
+visible = false
 region_enabled = true
-region_rect = Rect2(0, 0, 101, 291)
 
 [node name="instance85" type="Node2D" parent="." unique_id=505271446]
-position = Vector2(151, 268)
+visible = false
 
 [node name="instance86" type="Sprite2D" parent="instance85" unique_id=1796456992]
-texture = ExtResource("atlas_texture_0")
+visible = false
 region_enabled = true
-region_rect = Rect2(0, 0, 101, 291)
 
 [node name="instance87" type="Node2D" parent="." unique_id=755091027]
-position = Vector2(151, 268)
+visible = false
 
 [node name="instance88" type="Sprite2D" parent="instance87" unique_id=1624880806]
-texture = ExtResource("atlas_texture_0")
+visible = false
 region_enabled = true
-region_rect = Rect2(0, 0, 101, 291)
 
 [node name="instance89" type="Node2D" parent="." unique_id=1027817361]
-position = Vector2(151, 268)
+visible = false
 
 [node name="instance90" type="Sprite2D" parent="instance89" unique_id=2136398313]
-texture = ExtResource("atlas_texture_0")
+visible = false
 region_enabled = true
-region_rect = Rect2(0, 0, 101, 291)
 
 [node name="instance92" type="Node2D" parent="." unique_id=608273338]
-position = Vector2(151, 268)
+visible = false
 
 [node name="instance93" type="Sprite2D" parent="instance92" unique_id=1149561441]
-texture = ExtResource("atlas_texture_0")
+visible = false
 region_enabled = true
-region_rect = Rect2(0, 0, 101, 291)
 
 [node name="instance94" type="Node2D" parent="." unique_id=610993749]
-position = Vector2(151, 268)
+visible = false
 
 [node name="instance95" type="Sprite2D" parent="instance94" unique_id=1000677213]
-texture = ExtResource("atlas_texture_0")
+visible = false
 region_enabled = true
-region_rect = Rect2(0, 0, 101, 291)
 
 [node name="instance96" type="Node2D" parent="." unique_id=918010416]
-position = Vector2(151, 268)
+visible = false
 
 [node name="instance97" type="Sprite2D" parent="instance96" unique_id=1648956806]
-texture = ExtResource("atlas_texture_0")
+visible = false
 region_enabled = true
-region_rect = Rect2(0, 0, 101, 291)
 
 [node name="instance99" type="Node2D" parent="." unique_id=1331108131]
-position = Vector2(151, 268)
+visible = false
 
 [node name="instance100" type="Sprite2D" parent="instance99" unique_id=764551749]
-texture = ExtResource("atlas_texture_0")
+visible = false
 region_enabled = true
-region_rect = Rect2(0, 0, 101, 291)
 
 [node name="instance101" type="Node2D" parent="." unique_id=1998580124]
-position = Vector2(151, 268)
+visible = false
 
 [node name="instance102" type="Sprite2D" parent="instance101" unique_id=1776732761]
-texture = ExtResource("atlas_texture_0")
+visible = false
 region_enabled = true
-region_rect = Rect2(0, 0, 101, 291)
 
 [node name="instance103" type="Node2D" parent="." unique_id=1520261934]
-position = Vector2(151, 268)
+visible = false
 
 [node name="instance104" type="Sprite2D" parent="instance103" unique_id=2119250016]
-texture = ExtResource("atlas_texture_0")
+visible = false
 region_enabled = true
-region_rect = Rect2(0, 0, 101, 291)
 
 [node name="instance106" type="Node2D" parent="." unique_id=1958765803]
-position = Vector2(151, 268)
+visible = false
 
 [node name="instance107" type="Sprite2D" parent="instance106" unique_id=1587145272]
-texture = ExtResource("atlas_texture_0")
+visible = false
 region_enabled = true
-region_rect = Rect2(0, 0, 101, 291)
 
 [node name="instance108" type="Node2D" parent="." unique_id=2105795108]
-position = Vector2(151, 268)
+visible = false
 
 [node name="instance109" type="Sprite2D" parent="instance108" unique_id=1730738260]
-texture = ExtResource("atlas_texture_0")
+visible = false
 region_enabled = true
-region_rect = Rect2(0, 0, 101, 291)
 
 [node name="instance110" type="Node2D" parent="." unique_id=904012372]
-position = Vector2(151, 268)
+visible = false
 
 [node name="instance111" type="Sprite2D" parent="instance110" unique_id=1717586756]
-texture = ExtResource("atlas_texture_0")
+visible = false
 region_enabled = true
-region_rect = Rect2(0, 0, 101, 291)
 
 [node name="instance113" type="Node2D" parent="." unique_id=1663260981]
-position = Vector2(151, 268)
+visible = false
 
 [node name="instance114" type="Sprite2D" parent="instance113" unique_id=1778629530]
-texture = ExtResource("atlas_texture_0")
+visible = false
 region_enabled = true
-region_rect = Rect2(0, 0, 101, 291)
 
 [node name="instance115" type="Node2D" parent="." unique_id=329159739]
-position = Vector2(151, 268)
+visible = false
 
 [node name="instance116" type="Sprite2D" parent="instance115" unique_id=726533950]
-texture = ExtResource("atlas_texture_0")
+visible = false
 region_enabled = true
-region_rect = Rect2(0, 0, 101, 291)
 
 [node name="instance117" type="Node2D" parent="." unique_id=1242175132]
-position = Vector2(151, 268)
+visible = false
 
 [node name="instance118" type="Sprite2D" parent="instance117" unique_id=1754444433]
-texture = ExtResource("atlas_texture_0")
+visible = false
 region_enabled = true
-region_rect = Rect2(0, 0, 101, 291)
 
 [node name="instance119" type="Node2D" parent="." unique_id=19565726]
-position = Vector2(151, 268)
+visible = false
 
 [node name="instance120" type="Sprite2D" parent="instance119" unique_id=247897697]
-texture = ExtResource("atlas_texture_0")
+visible = false
 region_enabled = true
-region_rect = Rect2(0, 0, 101, 291)
 
 [node name="instance121" type="Node2D" parent="." unique_id=1636487489]
-position = Vector2(151, 268)
+visible = false
 
 [node name="instance122" type="Sprite2D" parent="instance121" unique_id=1624431401]
-texture = ExtResource("atlas_texture_0")
+visible = false
 region_enabled = true
-region_rect = Rect2(0, 0, 101, 291)
 
 [node name="instance123" type="Sprite2D" parent="." unique_id=873577204]
-z_index = 1
-position = Vector2(154, 113)
-texture = ExtResource("atlas_texture_0")
+visible = false
 region_enabled = true
-region_rect = Rect2(101, 0, 68, 68)
 
 [node name="instance124" type="Node2D" parent="." unique_id=1090196620]
-position = Vector2(151, 268)
+visible = false
 
 [node name="instance125" type="Sprite2D" parent="instance124" unique_id=482532065]
-texture = ExtResource("atlas_texture_0")
+visible = false
 region_enabled = true
-region_rect = Rect2(0, 0, 101, 291)
 
 [node name="instance126" type="Node2D" parent="." unique_id=255025589]
-position = Vector2(151, 268)
+visible = false
 
 [node name="instance127" type="Sprite2D" parent="instance126" unique_id=1212117389]
-texture = ExtResource("atlas_texture_0")
+visible = false
 region_enabled = true
-region_rect = Rect2(0, 0, 101, 291)
 
 [node name="instance128" type="Sprite2D" parent="." unique_id=705671485]
-z_index = 1
-position = Vector2(154, 113)
-texture = ExtResource("atlas_texture_0")
+visible = false
 region_enabled = true
-region_rect = Rect2(101, 0, 68, 68)
 
 [node name="instance129" type="Node2D" parent="." unique_id=1119641699]
-position = Vector2(151, 268)
+visible = false
 
 [node name="instance130" type="Sprite2D" parent="instance129" unique_id=904911575]
-texture = ExtResource("atlas_texture_0")
+visible = false
 region_enabled = true
-region_rect = Rect2(0, 0, 101, 291)
 
 [node name="instance131" type="Node2D" parent="." unique_id=1410854195]
-position = Vector2(151, 268)
+visible = false
 
 [node name="instance132" type="Sprite2D" parent="instance131" unique_id=1172701432]
-texture = ExtResource("atlas_texture_0")
+visible = false
 region_enabled = true
-region_rect = Rect2(0, 0, 101, 291)
 
 [node name="instance133" type="Node2D" parent="." unique_id=1097472730]
-position = Vector2(151, 268)
+visible = false
 
 [node name="instance134" type="Sprite2D" parent="instance133" unique_id=1291916190]
-texture = ExtResource("atlas_texture_0")
+visible = false
 region_enabled = true
-region_rect = Rect2(0, 0, 101, 291)
 
 [node name="instance135" type="Node2D" parent="." unique_id=901397983]
-position = Vector2(151, 268)
+visible = false
 
 [node name="instance136" type="Sprite2D" parent="instance135" unique_id=134091519]
-texture = ExtResource("atlas_texture_0")
+visible = false
 region_enabled = true
-region_rect = Rect2(0, 0, 101, 291)
 
 [node name="instance137" type="Node2D" parent="." unique_id=767754716]
-position = Vector2(151, 268)
+visible = false
 
 [node name="instance138" type="Sprite2D" parent="instance137" unique_id=758615316]
-texture = ExtResource("atlas_texture_0")
+visible = false
 region_enabled = true
-region_rect = Rect2(0, 0, 101, 291)
 
 [node name="instance139" type="Node2D" parent="." unique_id=725898177]
-position = Vector2(151, 268)
+visible = false
 
 [node name="instance140" type="Sprite2D" parent="instance139" unique_id=1724540042]
-texture = ExtResource("atlas_texture_0")
+visible = false
 region_enabled = true
-region_rect = Rect2(0, 0, 101, 291)
 
 [node name="instance141" type="Node2D" parent="." unique_id=305118179]
-position = Vector2(151, 268)
+visible = false
 
 [node name="instance142" type="Sprite2D" parent="instance141" unique_id=860747050]
-texture = ExtResource("atlas_texture_0")
+visible = false
 region_enabled = true
-region_rect = Rect2(0, 0, 101, 291)
 
 [node name="instance143" type="Node2D" parent="." unique_id=424558107]
-position = Vector2(151, 268)
+visible = false
 
 [node name="instance144" type="Sprite2D" parent="instance143" unique_id=1227157075]
-texture = ExtResource("atlas_texture_0")
+visible = false
 region_enabled = true
-region_rect = Rect2(0, 0, 101, 291)
 
 [node name="instance145" type="Node2D" parent="." unique_id=560571250]
-position = Vector2(151, 268)
+visible = false
 
 [node name="instance146" type="Sprite2D" parent="instance145" unique_id=1153862242]
-texture = ExtResource("atlas_texture_0")
+visible = false
 region_enabled = true
-region_rect = Rect2(0, 0, 101, 291)
 
 [node name="instance148" type="Node2D" parent="." unique_id=163875653]
-position = Vector2(151, 268)
+visible = false
 
 [node name="instance149" type="Sprite2D" parent="instance148" unique_id=306284818]
-texture = ExtResource("atlas_texture_0")
+visible = false
 region_enabled = true
-region_rect = Rect2(0, 0, 101, 291)
 
 [node name="instance150" type="Node2D" parent="." unique_id=659994289]
-position = Vector2(151, 268)
+visible = false
 
 [node name="instance151" type="Sprite2D" parent="instance150" unique_id=540518987]
-texture = ExtResource("atlas_texture_0")
+visible = false
 region_enabled = true
-region_rect = Rect2(0, 0, 101, 291)
 
 [node name="instance152" type="Node2D" parent="." unique_id=653836818]
-position = Vector2(151, 268)
+visible = false
 
 [node name="instance153" type="Sprite2D" parent="instance152" unique_id=2124677608]
-texture = ExtResource("atlas_texture_0")
+visible = false
 region_enabled = true
-region_rect = Rect2(0, 0, 101, 291)
 
 [node name="instance154" type="Node2D" parent="." unique_id=684244662]
 visible = false
 
 [node name="instance155" type="Sprite2D" parent="instance154" unique_id=1230064019]
+visible = false
 region_enabled = true
 
 [node name="instance156" type="Node2D" parent="." unique_id=340956036]
-position = Vector2(151, 268)
+visible = false
 
 [node name="instance157" type="Sprite2D" parent="instance156" unique_id=1966318051]
-texture = ExtResource("atlas_texture_0")
+visible = false
 region_enabled = true
-region_rect = Rect2(0, 0, 101, 291)
 
 [node name="instance158" type="Node2D" parent="instance156" unique_id=635627635]
+visible = false
 
 [node name="instance159" type="Sprite2D" parent="instance156/instance158" unique_id=146233691]
+visible = false
 region_enabled = true
 
 [node name="instance160" type="Sprite2D" parent="." unique_id=447017100]
-z_index = 1
-position = Vector2(154, 113)
-texture = ExtResource("atlas_texture_0")
+visible = false
 region_enabled = true
-region_rect = Rect2(101, 0, 68, 68)
 
 [node name="instance161" type="Node2D" parent="." unique_id=47442640]
 visible = false
 
 [node name="instance162" type="Sprite2D" parent="instance161" unique_id=605620332]
+visible = false
 region_enabled = true
 
 [node name="instance163" type="Node2D" parent="." unique_id=436047139]
-position = Vector2(151, 268)
+visible = false
 
 [node name="instance164" type="Sprite2D" parent="instance163" unique_id=568212942]
-texture = ExtResource("atlas_texture_0")
+visible = false
 region_enabled = true
-region_rect = Rect2(0, 0, 101, 291)
 
 [node name="instance165" type="Node2D" parent="instance163" unique_id=1291677146]
+visible = false
 
 [node name="instance166" type="Sprite2D" parent="instance163/instance165" unique_id=2142891923]
+visible = false
 region_enabled = true
 
 [node name="instance167" type="Node2D" parent="." unique_id=1361159121]
-position = Vector2(151, 268)
+visible = false
 
 [node name="instance168" type="Sprite2D" parent="instance167" unique_id=876888065]
-texture = ExtResource("atlas_texture_0")
+visible = false
 region_enabled = true
-region_rect = Rect2(0, 0, 101, 291)
 
 [node name="instance169" type="Sprite2D" parent="." unique_id=1797641858]
-z_index = 1
-position = Vector2(154, 113)
-texture = ExtResource("atlas_texture_0")
+visible = false
 region_enabled = true
-region_rect = Rect2(101, 0, 68, 68)
 
 [node name="instance170" type="Node2D" parent="." unique_id=366496378]
 visible = false
 
 [node name="instance171" type="Sprite2D" parent="instance170" unique_id=192464343]
+visible = false
 region_enabled = true
 
 [node name="instance173" type="Node2D" parent="." unique_id=530980710]
-position = Vector2(151, 268)
+visible = false
 
 [node name="instance174" type="Sprite2D" parent="instance173" unique_id=853796227]
-texture = ExtResource("atlas_texture_0")
+visible = false
 region_enabled = true
-region_rect = Rect2(0, 0, 101, 291)
 
 [node name="instance176" type="Node2D" parent="." unique_id=1727029596]
 visible = false
