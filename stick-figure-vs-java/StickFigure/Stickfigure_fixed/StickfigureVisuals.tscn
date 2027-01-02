@@ -7,27 +7,33 @@
 [node name="StickfigureVisuals" type="Node2D" unique_id=1455988142]
 script = ExtResource("1_s5qyt")
 
-[node name="body" type="Node2D" parent="." unique_id=881115160]
-position = Vector2(151, 268)
+[node name="Node2D" type="Node2D" parent="." unique_id=561795478]
+position = Vector2(-154, -210)
+metadata/_edit_group_ = true
 
-[node name="instance25" type="Sprite2D" parent="body" unique_id=259399007]
+[node name="body" type="Node2D" parent="Node2D" unique_id=881115160]
+position = Vector2(177, 163)
+
+[node name="instance25" type="Sprite2D" parent="Node2D/body" unique_id=259399007]
 texture = ExtResource("2_lufr4")
 region_enabled = true
-region_rect = Rect2(0, 0, 101, 291)
+region_rect = Rect2(0, 616, 156, 226)
 
-[node name="head" type="Node2D" parent="." unique_id=932856331]
+[node name="head" type="Node2D" parent="Node2D" unique_id=932856331]
 z_index = 1
-position = Vector2(154, 113)
+position = Vector2(205, 56)
 
-[node name="instance26" type="Sprite2D" parent="head" unique_id=78320673]
+[node name="instance26" type="Sprite2D" parent="Node2D/head" unique_id=78320673]
+scale = Vector2(1.03, 0.96)
 texture = ExtResource("2_lufr4")
 region_enabled = true
 region_rect = Rect2(101, 0, 68, 68)
 
-[node name="extra" type="Node2D" parent="." unique_id=300976872]
+[node name="extra" type="Node2D" parent="Node2D" unique_id=300976872]
 visible = false
 
-[node name="instance113" type="Sprite2D" parent="extra" unique_id=518508516]
+[node name="instance113" type="Sprite2D" parent="Node2D/extra" unique_id=518508516]
+visible = false
 region_enabled = true
 
 [node name="AnimationPlayer" type="AnimationPlayer" parent="." unique_id=358095042]

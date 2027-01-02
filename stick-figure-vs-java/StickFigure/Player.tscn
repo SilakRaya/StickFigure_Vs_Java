@@ -1,7 +1,7 @@
 [gd_scene format=3 uid="uid://h1awaavsf8n1"]
 
 [ext_resource type="Script" uid="uid://dfmywyfmfy36d" path="res://StickFigure/Player.cs" id="1_7h7tw"]
-[ext_resource type="PackedScene" uid="uid://eyf0x8pcboy" path="res://StickFigure/IdleTest/IdleTest.tscn" id="2_7h7tw"]
+[ext_resource type="PackedScene" uid="uid://52y6xvlb07rx" path="res://StickFigure/Stickfigure_fixed/StickfigureVisuals.tscn" id="2_7h7tw"]
 [ext_resource type="Script" uid="uid://b013mj3g6xuu7" path="res://StickFigure/MovementComponent.cs" id="4_brlyi"]
 [ext_resource type="Script" uid="uid://bqour6wgsarbu" path="res://StickFigure/InputComponent.cs" id="5_xm5s3"]
 [ext_resource type="Script" uid="uid://t01ae1vp841s" path="res://StickFigure/JumpComponent.cs" id="6_odn5g"]
@@ -14,10 +14,9 @@ size = Vector2(100, 352)
 [node name="Player" type="CharacterBody2D" unique_id=743474034]
 script = ExtResource("1_7h7tw")
 
-[node name="Visuals" type="Node2D" parent="." unique_id=195681957]
-
-[node name="IdleTest" parent="Visuals" unique_id=46643955 instance=ExtResource("2_7h7tw")]
-position = Vector2(-632, -352)
+[node name="StickfigureVisuals" parent="." unique_id=1455988142 instance=ExtResource("2_7h7tw")]
+unique_name_in_owner = true
+position = Vector2(18, -26)
 
 [node name="Camera2D" type="Camera2D" parent="." unique_id=2052936547]
 offset = Vector2(0, -200)
@@ -47,3 +46,8 @@ script = ExtResource("7_ugsqj")
 [node name="HealthComponent" type="Node" parent="." unique_id=376672350]
 unique_name_in_owner = true
 script = ExtResource("8_d07a2")
+
+[node name="AfkTimer" type="Timer" parent="." unique_id=173022414]
+unique_name_in_owner = true
+wait_time = 7.0
+one_shot = true

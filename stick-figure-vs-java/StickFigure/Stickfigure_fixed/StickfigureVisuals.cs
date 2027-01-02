@@ -33,14 +33,16 @@ public partial class StickfigureVisuals : Node2D
 {
 	private AnimationPlayer _play;
 	private readonly Random _rand = new Random();
+	public State CurrentState => _state;
 
-    public enum State
+	public enum State
 	{
 		Idle,
 		Jump,
 		Run,
 		RunHalt,
 		Walk,
+		WalkHalt,
 		Fall,
 		Coding,
 		CodingStop,
@@ -57,74 +59,133 @@ public partial class StickfigureVisuals : Node2D
 		switch (_state)
 		{
 			case State.Idle:
-                PlayIdle();
+				PlayIdle();
 				break;
-            case State.Jump:
-                _play.Play("Jump");
-                break;
-            case State.Run:
-                _play.Play("Run");
-                break;
-            case State.RunHalt:
-                _play.Play("RunHalt");
-                break;
-            case State.Walk:
-                _play.Play("Walk");
-                break;
-            case State.Fall:
-                _play.Play("Fall");
-                break;
-            case State.Coding:
-                _play.Play("Coding");
-                break;
-            case State.CodingStop:
-                _play.Play("CodingStop");
-                break;
-            case State.Afk1:
-                PlayAfk();
-                break;
-        }// End of switch
-    }// End of _Ready
+			case State.Jump:
+				_play.Play("Jump");
+				break;
+			case State.Run:
+				_play.Play("Run");
+				break;
+			case State.RunHalt:
+				_play.Play("RunHalt");
+				break;
+			case State.Walk:
+				_play.Play("Walk");
+				break;
+			case State.Fall:
+				_play.Play("Fall");
+				break;
+			case State.Coding:
+				_play.Play("Coding");
+				break;
+			case State.CodingStop:
+				_play.Play("CodingStop");
+				break;
+			case State.Afk1:
+				PlayAfk();
+				break;
+		}// End of switch
+	}// End of _Ready
 
-    /// <summary>
-    /// This method is used for setting up the state of the visual
-    /// </summary>
-    /// <param name="state"></param>
-	public void SetState(State state)
-    {
-        _state = state;
-    }
+	/// <summary>
+	/// This method is used for setting up the state of the visual
+	/// </summary>
+	/// <param name="state"></param>
+	
+public void SetState(State state)
+{
+	// Prevent replaying the same animation
+	if (_state == state)
+		return;
 
+	// Update current state
+	_state = state;
 
-    /// <summary>
-    ///  This method plays a random idle animation from the IdleAnim 1/2/3 branch of the Idle - 0 animation
-    /// </summary>
-    private void PlayIdle()
-    {
-        int roll = _rand.Next(1, 4); // Generates a random number between 1 and 3
+	// Play animation based on state
+	switch (_state)
+	{
+		case State.Idle:
+			PlayIdle();
+			break;
 
-        if (roll == 1)
-        {
-            _play.Play("Idle1");
+		case State.Walk:
+			_play.Play("Walk");
+			break;
 
-        }
-        else if (roll == 2)
-        {
-            _play.Play("Idle2");
-        }
-        else if (roll == 3)
-        {
-            _play.Play("Idle3");
-        }
-    }// End of PlayIdle
+		case State.WalkHalt:
+			PlayWalkHalt();
+			break;
 
-    /// <summary>
-    /// This has more animation, but as of right now there is only one animation
-    /// </summary>
-    private void PlayAfk()
-    {
-        //int roll = _rand.Next(1, 4); // Generates a random number between 1 and 3
-        _play.Play("Afk1");
-    }
+		case State.Run:
+			_play.Play("Run");
+			break;
+
+		case State.RunHalt:
+			_play.Play("RunHalt");
+			break;
+
+		case State.Jump:
+			_play.Play("Jump");
+			break;
+
+		case State.Fall:
+			_play.Play("Fall");
+			break;
+
+		case State.Coding:
+			_play.Play("Coding");
+			break;
+
+		case State.CodingStop:
+			_play.Play("CodingStop");
+			break;
+
+		case State.Afk1:
+			PlayAfk();
+			break;
+	}
+}
+
+	/// <summary>
+	///  This method plays a random idle animation from the IdleAnim 1/2/3 branch of the Idle - 0 animation
+	/// </summary>
+	private void PlayIdle()
+	{
+		int roll = _rand.Next(1, 4); // Generates a random number between 1 and 3
+
+		if (roll == 1)
+		{
+			_play.Play("Idle1");
+
+		}
+		else if (roll == 2)
+		{
+			_play.Play("Idle2");
+		}
+		else if (roll == 3)
+		{
+			_play.Play("Idle3");
+		}
+	}// End of PlayIdle
+
+	// Wait for the animation to be finished
+	public async void PlayWalkHalt()
+	{
+		_play.Play("WalkHalt");
+
+		await ToSignal(_play, AnimationPlayer.SignalName.AnimationFinished);
+
+		SetState(State.Idle);
+	}
+
+	/// <summary>
+	/// This has more animation, but as of right now there is only one animation
+	/// </summary>
+	private void PlayAfk()
+	{
+		//int roll = _rand.Next(1, 4); // Generates a random number between 1 and 3
+		_play.Play("Afk1");
+	}
 
 }// End of class
