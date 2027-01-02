@@ -101,6 +101,12 @@ public partial class Player : CharacterBody2D
 
 	private void UpdateVisuals(float direction)
 	{
+		//if (Input.IsActionJustPressed("Editor_Enter")) {
+		//	_visuals.SetState(StickfigureVisuals.State.Coding);
+		//} else if (Input.IsActionJustPressed("Editor_Exit")) {
+		//	_visuals.SetState(StickfigureVisuals.State.CodingStop);
+		//}
+		
 		// Check if character is airborne
 		if (!IsOnFloor())
 		{
