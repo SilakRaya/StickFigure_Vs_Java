@@ -5,6 +5,8 @@ using System;
 // This class is responsible for reading what the player wants to do
 public partial class InputComponent : Node
 {
+	private StickfigureVisuals _visuals;
+
 	public float GetDirection() {
 		return Input.GetAxis("left", "right");
 	}

@@ -2,8 +2,12 @@ using Godot;
 using System;
 
 // @x40Arcade
+// 01/02/27 - Added coding visuals
 public partial class JavaEditor : Control
 {
+	// Coding visuals
+	private StickfigureVisuals _visuals;
+	
 	// Atributes
 	bool JavaEditorOn = false;
 	
@@ -28,6 +32,8 @@ public partial class JavaEditor : Control
 		// Animation stuff
 		_anim = GetNode<AnimationPlayer>("AnimationPlayer");
 		_anim.Play("Editor_Hide");
+		
+		
 		
 		// Editor stuff
 		_codeEdit = GetNode<CodeEdit>("CanvasLayer/Editor/CodeEdit");
