@@ -1,0 +1,36 @@
+[gd_scene format=3 uid="uid://52y6xvlb07rx"]
+
+[ext_resource type="Script" uid="uid://guwpntgrng3r" path="res://StickFigure/Stickfigure_fixed/StickfigureVisuals.cs" id="1_s5qyt"]
+[ext_resource type="Texture2D" uid="uid://cl67wmo8l1ig7" path="res://StickFigure/Stickfigure_fixed/textures/texture_atlas_0.png" id="2_lufr4"]
+[ext_resource type="AnimationLibrary" uid="uid://bk45ohntsjvx0" path="res://StickFigure/Stickfigure_fixed/StickfigureVisuals.res" id="3_4l4kb"]
+
+[node name="StickfigureVisuals" type="Node2D" unique_id=1455988142]
+script = ExtResource("1_s5qyt")
+
+[node name="body" type="Node2D" parent="." unique_id=881115160]
+position = Vector2(151, 268)
+
+[node name="instance25" type="Sprite2D" parent="body" unique_id=259399007]
+texture = ExtResource("2_lufr4")
+region_enabled = true
+region_rect = Rect2(0, 0, 101, 291)
+
+[node name="head" type="Node2D" parent="." unique_id=932856331]
+z_index = 1
+position = Vector2(154, 113)
+
+[node name="instance26" type="Sprite2D" parent="head" unique_id=78320673]
+texture = ExtResource("2_lufr4")
+region_enabled = true
+region_rect = Rect2(101, 0, 68, 68)
+
+[node name="extra" type="Node2D" parent="." unique_id=300976872]
+visible = false
+
+[node name="instance113" type="Sprite2D" parent="extra" unique_id=518508516]
+region_enabled = true
+
+[node name="AnimationPlayer" type="AnimationPlayer" parent="." unique_id=358095042]
+unique_name_in_owner = true
+libraries/ = ExtResource("3_4l4kb")
+autoplay = &"Idle1"

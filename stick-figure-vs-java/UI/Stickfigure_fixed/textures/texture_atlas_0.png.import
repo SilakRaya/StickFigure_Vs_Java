@@ -2,16 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://oe34hnci1jvy"
-path="res://.godot/imported/texture_atlas_0.png-a07e413a5378c63497ccdb5d993cae14.ctex"
+uid="uid://c3y3rkxulqwb3"
+path="res://.godot/imported/texture_atlas_0.png-ebd35a643c78e3ac64e1353b82e6c15f.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://StickFigure/textures/texture_atlas_0.png"
-dest_files=["res://.godot/imported/texture_atlas_0.png-a07e413a5378c63497ccdb5d993cae14.ctex"]
+source_file="res://UI/Stickfigure_fixed/textures/texture_atlas_0.png"
+dest_files=["res://.godot/imported/texture_atlas_0.png-ebd35a643c78e3ac64e1353b82e6c15f.ctex"]
 
 [params]
 
